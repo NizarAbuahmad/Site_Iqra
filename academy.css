@@ -5,7 +5,7 @@
 .academy-hero h1 { font-size: clamp(28px, 4.4vw, 42px); line-height: 1.35; margin: 0 0 12px; color: var(--navy, #0B1B33); }
 .academy-hero .lede { font-size: clamp(16px, 1.8vw, 18px); color: var(--muted, #5C6675); margin: 0; }
 .academy-meta { font-size: 13.5px; color: var(--muted, #5C6675); }
-.academy-video { display: block; width: 100%; max-width: 360px; margin: 24px auto; border-radius: 20px; border: 1px solid var(--border, #E6E3DB); background: var(--navy, #0B1B33); }
+.academy-video { display: block; width: 100%; height: auto; max-width: 360px; margin: 24px auto; border-radius: 20px; border: 1px solid var(--border, #E6E3DB); background: var(--navy, #0B1B33); }
 .academy-section { margin: 40px 0; }
 .academy-section h2 { font-size: clamp(21px, 3vw, 28px); color: var(--navy, #0B1B33); }
 .academy-tips li { background: #E3F2EF; border-radius: 12px; padding: 12px 16px; margin: 8px 0; list-style: none; }
@@ -16,7 +16,7 @@
 .academy-card { list-style: none; background: var(--card, #fff); border: 1px solid var(--border, #E6E3DB); border-radius: 16px; overflow: hidden; }
 .academy-card a { display: block; color: var(--navy, #0B1B33); text-decoration: none; }
 .academy-card a:focus-visible { outline: 3px solid var(--teal-ink, #006D65); outline-offset: -3px; }
-.academy-card img { display: block; width: 100%; aspect-ratio: 780 / 1000; object-fit: cover; object-position: top; }
+.academy-card img { display: block; width: 100%; height: auto; aspect-ratio: 780 / 1000; object-fit: cover; object-position: top; }
 .academy-card span { display: block; padding: 12px 14px; font-weight: 600; }
 
 /* Without JavaScript the steps stay a plain image list. */

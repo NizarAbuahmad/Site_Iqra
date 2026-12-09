@@ -164,6 +164,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <div class="head-cta">
       <a class="btn-sm btn-sm-primary" href="https://app.iqrra.com">ابدأ الآن</a>
+      <a class="btn-sm" href="/academy">الأكاديمية</a>
       <a class="btn-sm" href="/manhaj">المناهج</a>
     </div>
   </div>

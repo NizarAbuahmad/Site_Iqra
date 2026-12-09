@@ -31,7 +31,7 @@
  * rest.
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
 const SITE = 'https://www.iqrra.com';
 const all = JSON.parse(readFileSync(new URL('./data/curriculum.json', import.meta.url), 'utf8'));
@@ -163,6 +163,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <div class="head-cta">
       <a class="btn-sm btn-sm-primary" href="https://app.iqrra.com">ابدأ الآن</a>
+      <a class="btn-sm" href="/academy">الأكاديمية</a>
       <a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.iqra.teachingassistant"><span class="lg">حمّل تطبيق أندرويد</span><span class="sm">التطبيق</span></a>
     </div>
   </div>
@@ -552,6 +553,10 @@ for (const e of practiceLessons) {
 const blogPosts = JSON.parse(
   readFileSync(new URL('./data/blog-posts.json', root), 'utf8'),
 ).posts;
+// The Academy (tools-build-academy.mjs): only lessons with a recording are published.
+// No data file yet means no Academy, and nothing of it in the sitemap or llms.txt.
+const academyFile = new URL('./data/academy.json', root);
+const academy = existsSync(academyFile) ? JSON.parse(readFileSync(academyFile, 'utf8')).lessons.filter((l) => l.media) : [];
 // <lastmod> only where it is true: a blog post's own date (from the data file,
 // not the file's mtime, which every unrelated regeneration would change). The
 // curriculum pages are rebuilt wholesale from one snapshot, so a lastmod there
@@ -560,10 +565,13 @@ const blogPosts = JSON.parse(
 const lastmod = new Map([
   ['/blog', blogPosts.map((p) => p.updated || p.date).sort().at(-1)],
   ...blogPosts.map((p) => [`/blog/${p.slug}`, p.updated || p.date]),
+  ...academy.map((l) => [`/academy/${l.id}`, l.media.recordedAt]),
+  ...(academy.length ? [['/academy', academy.map((l) => l.media.recordedAt).sort().at(-1)]] : []),
 ]);
 const urls = [
   '/', '/manhaj', '/privacy', '/blog',
   ...blogPosts.map((p) => `/blog/${p.slug}`),
+  ...(academy.length ? ['/academy', ...academy.map((l) => `/academy/${l.id}`)] : []),
   ...data.map((p) => `/manhaj/${slug(p)}`),
   ...practiceLessons.map(lessonPath),
 ];
@@ -642,7 +650,9 @@ switched off, so they are deliberately absent from this list.
 - [Curriculum browser](${SITE}/manhaj): every published grade and subject, with units, lessons and official learning outcomes \u2014 one page per grade/subject pair.
 ${practiceLessons.map((e) => `- [تحضير درس ${e.titleAr}](${SITE}${lessonPath(e)}): official learning outcomes, one worked example and practice questions with solutions (Grade 10 mathematics).`).join('\n')}
 - [Blog](${SITE}/blog): practical tools for teachers.
-${blogPosts.map((b) => `- [${b.title}](${SITE}/blog/${b.slug}): ${b.description}`).join('\n')}
+${blogPosts.map((b) => `- [${b.title}](${SITE}/blog/${b.slug}): ${b.description}`).join('\n')}${academy.length ? `
+- [أكاديمية إقرأ](${SITE}/academy): short video lessons and click-through walkthroughs of the app.
+${academy.map((l) => `- [${l.title}](${SITE}/academy/${l.id}): ${l.summary}`).join('\n')}` : ''}
 - [The app](https://app.iqrra.com): the product itself.
 - [Android app on Google Play](https://play.google.com/store/apps/details?id=com.iqra.teachingassistant): the same account works in the app and in the browser.
 - [Privacy policy](${SITE}/privacy)
