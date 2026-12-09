@@ -31,6 +31,11 @@ header .wrap{display:flex; align-items:center; gap:16px; flex-wrap:wrap}
 /* Phones get the short Android label; the full one wrapped the header at 360px. */
 .head-cta .sm{display:none}
 @media(max-width:640px){.head-cta .lg{display:none} .head-cta .sm{display:inline}}
+/* Three buttons (trial, Academy, curriculum or app) fit one 84px row from 360px with tighter
+   padding; below that the Academy button gives way (it is also in the footer) so the header
+   does not wrap to 140px, which is what it did at 320-340px before the Academy link. */
+@media(max-width:640px){.head-cta{gap:5px} .head-cta .btn-sm{padding:8px 8px}}
+@media(max-width:359px){.head-cta a[href="/academy"]{display:none}}
 /* The header is sticky and 84px tall, so anchor jumps (the unit pills) and
    keyboard focus land below it; before this a unit's title sat entirely behind
    it. Below ~340px it no longer fits one row (140px), which would cover a fifth

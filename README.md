@@ -13,6 +13,7 @@ The marketing site. Static HTML, no build step. Vercel serves it; a push to
   is lost. Check it with `node --test tests/waitlist.test.mjs`
 - `tools-make-favicon.py` — regenerates the raster icons from `favicon.svg`
 - `data/blog-posts.json`, `data/posts/`, `tools-build-blog.mjs` — the blog (below)
+- `data/academy.json`, `academy/`, `academy.html`, `academy.js`, `academy.css`, `tools-build-academy.mjs` — «أكاديمية إقرأ» (below)
 
 ## Adding a blog post
 
@@ -40,6 +41,29 @@ not that block. The curriculum build does the same for the hero's proof line
 the `stats` markers. The FAQ is rendered from the same list as its structured data,
 so the visible questions and the schema cannot drift. `100-prompts-for-teachers`
 is the one bespoke post; every other slug uses the article template.
+
+## Adding an Academy lesson
+
+«أكاديمية إقرأ» (`/academy`, `/academy/<id>`) shows each lesson as a short video plus a
+tap-by-tap walkthrough of the real app. The pages are generated and committed, like the blog's.
+
+1. The lesson is recorded in the Iqraa repo, by script: see `e2e/academy/README.md` there
+   (it covers adding a lesson and re-recording one).
+2. From that repo's `e2e/`, `node academy/publish.mjs <this checkout>` writes
+   `data/academy.json` and copies each recorded lesson's `video.mp4`, `poster.jpg` and step
+   images to `academy/media/<id>/`. Do not edit `data/academy.json` by hand.
+3. `node tools-build-academy.mjs && node tools-build-curriculum.mjs`, then commit what they
+   write. The first writes `academy.html` and `academy/<id>.html`; the second owns
+   `sitemap.xml` and `llms.txt` (and rewrites every `/manhaj` page, so check
+   `git status` shows only what you expect).
+4. `node --test tests/*.test.mjs` checks the build: every published lesson has its page and
+   media, the sitemap lists exactly the published pages, and the walkthrough markup is what
+   `academy.js` expects.
+
+A lesson with no recording (`media: null`) is not published: no page, not in the index, not
+in the sitemap or `llms.txt`. A malformed hotspot in the data fails the build instead of
+shipping a ring in the wrong place. The recordings show demo data, and each lesson page
+says so.
 
 ## The contact form needs two environment variables
 
