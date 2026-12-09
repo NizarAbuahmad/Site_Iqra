@@ -12,6 +12,9 @@
  * the hand-written pages, and hiding it from the repo would not hide it from the
  * browser.
  *
+ * This file also loads the Contentsquare tag (heatmaps and masked screen
+ * recordings) — see the block at the bottom, and privacy.html, which declares it.
+ *
  * Loader snippet verbatim from posthog.com/docs/libraries/js. It replaces
  * `.i.posthog.com` with `-assets.i.posthog.com` in api_host to find array.js, so
  * the two hosts below are not independently editable — change api_host and the
@@ -27,3 +30,33 @@ posthog.init('phc_t7Gd3Z4L7v3zDkPAciXoCvndiVqGfVxzGquEfbJPq9r8', {
   // means editing the policy first, in both this repo and the app's.
   disable_session_recording: true,
 });
+
+/*
+ * Contentsquare — heatmaps and screen recordings, the same project (and tag) the
+ * web app at app.iqrra.com reports to.
+ *
+ * The tag id is public, like the PostHog token above. Every page loads this file,
+ * so this is the one place the tag is installed; the generated pages need no
+ * change.
+ *
+ * Recordings are masked: `data-cs-mask` on <body> makes Contentsquare remove the
+ * content of the element and everything inside it, so replays show layout and
+ * clicks, not text (what the contact form and site assistant receive included).
+ * The attribute is set BEFORE the tag is added, and the tag is not added if it
+ * cannot be — a masking failure must not become an unmasked recording. Do not add
+ * unmask rules in the Contentsquare project (Data masking should stay on «Full
+ * masking»). privacy.html declares this; change one, change the other.
+ */
+(function () {
+  try {
+    if (window._uxa || !document.body) return;
+    document.body.setAttribute('data-cs-mask', '');
+    window._uxa = [];
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://t.contentsquare.net/uxa/68a876b193165.js';
+    document.head.appendChild(s);
+  } catch (e) {
+    // Analytics must never break the page it is watching.
+  }
+})();
