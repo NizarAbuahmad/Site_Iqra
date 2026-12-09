@@ -18,6 +18,15 @@ test('stepLabel speaks Arabic digits', () => {
   assert.equal(core.stepLabel(0, 4), 'الخطوة ١ من ٤');
 });
 
+test('arrowDelta follows the reading direction', () => {
+  assert.equal(core.arrowDelta('ArrowLeft', true), 1);   // RTL: left is forward
+  assert.equal(core.arrowDelta('ArrowRight', true), -1);
+  assert.equal(core.arrowDelta('ArrowRight', false), 1); // LTR: right is forward
+  assert.equal(core.arrowDelta('ArrowLeft', false), -1);
+  assert.equal(core.arrowDelta('ArrowUp', true), 0);
+  assert.equal(core.arrowDelta('Enter', false), 0);
+});
+
 // ---------------------------------------------------------------------------
 // Build invariants (Task 11). They read data/academy.json when it exists; in a checkout
 // without it (before the first publish) the data-driven ones pass vacuously.
@@ -209,6 +218,8 @@ test('builder: the video is not autoplayed, the demo-data note and the other les
     assert.equal(run().status, 0);
     const html = readFileSync(join(dir, 'academy', 'x.html'), 'utf8');
     assert.match(html, /<video class="academy-video" controls playsinline preload="metadata" poster="\/academy\/media\/x\/poster\.jpg"/);
+    // 780x2024 is the recorder's output: 1688 app frame + 240 caption band + 96 controls gutter.
+    assert.match(html, /<video [^>]*width="780" height="2024">/);
     assert.equal(/autoplay/.test(html), false);
     assert.ok(html.includes('بيانات تجريبية'));
     assert.ok(html.includes('href="/academy/y"'));

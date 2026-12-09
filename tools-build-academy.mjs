@@ -21,8 +21,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, unlink
 const root = new URL('./', import.meta.url);
 const SITE = 'https://www.iqrra.com';
 const APP = 'https://app.iqrra.com';
-const SOCIAL_IMAGE = '/img/og.jpg'; // 1200x630: the lesson poster is 780x1928, which no social card shows well
-const SHOT = { w: 780, h: 1688 }; // the walkthrough screenshots; the poster and video are 780x1928
+const SOCIAL_IMAGE = '/img/og.jpg'; // 1200x630: the lesson poster is 780x2024, which no social card shows well
+const SHOT = { w: 780, h: 1688 }; // the walkthrough screenshots; the poster and video are 780x2024
 
 const dataFile = new URL('./data/academy.json', root);
 if (!existsSync(dataFile)) {
@@ -179,7 +179,7 @@ function lessonPage(l) {
   <h1>${esc(l.title)}</h1>
   <p class="lede">${esc(l.summary)}</p>
 </section>
-<video class="academy-video" controls playsinline preload="metadata" poster="${esc(m.poster)}" width="780" height="1928">
+<video class="academy-video" controls playsinline preload="metadata" poster="${esc(m.poster)}" width="780" height="2024">
   <source src="${esc(m.video)}" type="video/mp4">
 </video>
 <p class="academy-meta">التسجيل أعلاه من حساب تجريبي: الصف والطلبة والنتائج فيه بيانات تجريبية، وفي تطبيقك ترى صفوفك وطلبتك ونتائجهم.</p>
