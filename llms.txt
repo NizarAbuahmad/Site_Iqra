@@ -66,6 +66,10 @@ switched off, so they are deliberately absent from this list.
 - [كيف تبدأ الحصة؟ ٨ طرق تشدّ انتباه طلبتك من أول دقيقة](https://www.iqrra.com/blog/how-to-start-a-lesson): نشاط الدقائق الأولى، ومراجعة سريعة، ولغز أو سؤال مفاجئ، إضافة إلى خمس طرق أخرى لبدء الحصة، مع خطة جاهزة لأول خمس دقائق.
 - [كيف تُغلق الحصة؟ ٩ طرق للتأكد من أن طلبتك فهموا](https://www.iqrra.com/blog/how-to-close-a-lesson): بطاقة الخروج، وملخص بجملة واحدة، وسؤال يجيب عنه الجميع، إضافة إلى ست طرق أخرى لإغلاق الحصة في دقيقة إلى خمس دقائق، مع خطة جاهزة لآخر خمس دقائق.
 - [١٠٠ أمر ذكي للمعلم: أوامر جاهزة للتحضير والتقويم](https://www.iqrra.com/blog/100-prompts-for-teachers): مئة أمر جاهز للنسخ: ستون تعمل مع أي مساعد ذكي، وأربعون مكتوبة لمساعد إقرأ مربوطة بدرسك في المنهاج الأردني.
+- [أكاديمية إقرأ](https://www.iqrra.com/academy): short video lessons and click-through walkthroughs of the app.
+- [خطة الدرس](https://www.iqrra.com/academy/lesson-plan): خطة كاملة لحصتك على درس من كتابك، من التمهيد حتى الواجب، وبنموذج الوزارة إن أردت.
+- [الاختبار القصير للطباعة](https://www.iqrra.com/academy/quiz): ورقة أسئلة على الدرس تطبعها وتوزّعها: اختيار متعدد، وصح أو خطأ، وإكمال فراغ، وإجابة قصيرة.
+- [أين أخطأت الشعبة](https://www.iqrra.com/academy/mistakes): في نتائج الاختبار ترى الخيار الخاطئ الذي اختاره عدد من طلبتك، بالأعداد الفعلية، فتعرف ما الذي تعيد شرحه.
 - [The app](https://app.iqrra.com): the product itself.
 - [Android app on Google Play](https://play.google.com/store/apps/details?id=com.iqra.teachingassistant): the same account works in the app and in the browser.
 - [Privacy policy](https://www.iqrra.com/privacy)
@@ -76,4 +80,4 @@ Iqrra (إقرأ) — Arabic teaching assistant for the Jordanian national curric
 https://www.iqrra.com/ · info@iqrra.com
 
 Coverage figures generated from the same curriculum snapshot that builds
-https://www.iqrra.com/manhaj. Last generated: 2026-10-27.
+https://www.iqrra.com/manhaj. Last generated: 2026-12-09.
