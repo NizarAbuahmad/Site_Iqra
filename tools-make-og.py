@@ -16,7 +16,8 @@ import arabic_reshaper
 from bidi.algorithm import get_display
 
 W, H = 1200, 630
-NAVY, TEAL, AQUA, MUTED = (8, 27, 58), (0, 169, 157), (52, 214, 198), (159, 179, 200)
+# Ink and saffron (DESIGN.md): ink ground, on-dark text, on-dark muted line.
+INK, ON_DARK, MUTED = (12, 59, 46), (227, 239, 232), (169, 197, 184)
 OUT = "img/og.jpg"
 SHOT = "img/tools.jpg"
 FONT = r"C:\Windows\Fonts\segoeuib.ttf"
@@ -43,9 +44,9 @@ def rounded(img, r):
     return img
 
 
-base = Image.new("RGB", (W, H), NAVY)
-glow = Image.new("RGB", (W, H), NAVY)
-ImageDraw.Draw(glow).ellipse([-120, 60, 640, 700], fill=(14, 78, 92))
+base = Image.new("RGB", (W, H), INK)
+glow = Image.new("RGB", (W, H), INK)
+ImageDraw.Draw(glow).ellipse([-120, 60, 640, 700], fill=(21, 82, 64))
 base = Image.blend(base, glow.filter(ImageFilter.GaussianBlur(110)), 0.85)
 
 # Phone screenshot on the left, with a soft shadow.
@@ -82,8 +83,8 @@ def line(text, font, fill, y):
 f_eye = ImageFont.truetype(FONT, 25)
 eye = ar(EYEBROW)
 ew = d.textlength(eye, font=f_eye)
-d.rounded_rectangle([RIGHT - ew - 30, 112, RIGHT, 167], 27, fill=(16, 60, 74))
-d.text((RIGHT - ew - 15, 122), eye, font=f_eye, fill=AQUA)
+d.rounded_rectangle([RIGHT - ew - 30, 112, RIGHT, 167], 27, fill=(31, 84, 67))
+d.text((RIGHT - ew - 15, 122), eye, font=f_eye, fill=ON_DARK)
 
 # Both headline lines share one size so they read as one sentence.
 f_head = min((fit(h, 56, COL) for h in HEADLINE), key=lambda f: f.size)
@@ -97,7 +98,7 @@ logo = logo.resize((round(logo.width * lh / logo.height), lh), Image.LANCZOS)
 base.paste(logo, (RIGHT - logo.width, 468), logo)
 f_brand = ImageFont.truetype(FONT, 26)
 t = ar(BRAND)
-d.text((RIGHT - logo.width - 28 - d.textlength(t, font=f_brand), 468 + (lh - 34) // 2), t, font=f_brand, fill=AQUA)
+d.text((RIGHT - logo.width - 28 - d.textlength(t, font=f_brand), 468 + (lh - 34) // 2), t, font=f_brand, fill=ON_DARK)
 
 base.save(OUT, "JPEG", quality=88, optimize=True)
 print(f"wrote {OUT} {base.size}, headline at {f_head.size}px in a {COL}px column")
