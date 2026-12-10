@@ -23,7 +23,8 @@ from bidi.algorithm import get_display
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1200, 630
-NAVY, TEAL, AQUA, MUTED = (8, 27, 58), (0, 169, 157), (52, 214, 198), (159, 179, 200)
+# Ink and saffron (DESIGN.md): ink ground, on-dark text, on-dark muted line.
+INK, ON_DARK, MUTED = (12, 59, 46), (227, 239, 232), (169, 197, 184)
 FONT = r"C:\Windows\Fonts\segoeuib.ttf"
 LOGO = "img/logo-lockup-white.png"
 OUT_DIR = "img/og"
@@ -41,9 +42,9 @@ def ar(t):
 
 
 def background():
-    base = Image.new("RGB", (W, H), NAVY)
-    glow = Image.new("RGB", (W, H), NAVY)
-    ImageDraw.Draw(glow).ellipse([-120, 60, 700, 720], fill=(14, 78, 92))
+    base = Image.new("RGB", (W, H), INK)
+    glow = Image.new("RGB", (W, H), INK)
+    ImageDraw.Draw(glow).ellipse([-120, 60, 700, 720], fill=(21, 82, 64))
     return Image.blend(base, glow.filter(ImageFilter.GaussianBlur(110)), 0.85)
 
 
@@ -76,8 +77,8 @@ def card(post):
     f_k = ImageFont.truetype(FONT, 25)
     kicker = ar(post["kicker"])
     kw = d.textlength(kicker, font=f_k)
-    d.rounded_rectangle([RIGHT - kw - 30, 70, RIGHT, 125], 27, fill=(16, 60, 74))
-    d.text((RIGHT - kw - 15, 80), kicker, font=f_k, fill=AQUA)
+    d.rounded_rectangle([RIGHT - kw - 30, 70, RIGHT, 125], 27, fill=(31, 84, 67))
+    d.text((RIGHT - kw - 15, 80), kicker, font=f_k, fill=ON_DARK)
 
     # Title, right-aligned.
     y = 165
@@ -93,7 +94,7 @@ def card(post):
     img.paste(logo, (LEFT - 10, H - lh - 36), logo)
     f_b = ImageFont.truetype(FONT, 27)
     tag = ar("مدونة إقرأ للمعلمين")
-    d.text((RIGHT - d.textlength(tag, font=f_b), H - 82), tag, font=f_b, fill=TEAL)
+    d.text((RIGHT - d.textlength(tag, font=f_b), H - 82), tag, font=f_b, fill=ON_DARK)
 
     return img, len(lines), size
 

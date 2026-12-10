@@ -1,36 +1,47 @@
 ---
 # gstack: design-md-format=spec
 name: iqrra.com
-description: An evidence-first Arabic marketing site for a teacher-facing AI tool — real product screenshots over illustration, contrast-audited teal, editorial restraint.
+description: An evidence-first Arabic marketing site for a teacher-facing AI tool — real product screenshots over illustration, "Ink and saffron" (حبر وزعفران): deep ink-green surfaces, one saffron call to action, emerald links, warm paper.
 colors:
-  primary: "#006D65"          # teal-ink — every button, link, active state; 6.22:1 white-on-fill
-  on-primary: "#ffffff"
-  surface: "#ffffff"           # card
-  background: "#F6F5F1"
-  text: "#0B1B33"               # navy
-  text-muted: "#5C6675"
-  accent: "#34D6C6"             # aqua — AI/highlight moments (dots, closing-panel CTA), never body text
-  brand: "#00A99D"              # logo teal — decorative/logo only, 2.93:1, fails text contrast
-  border: "#E6E3DB"
+  primary: "#F2A93B"            # saffron — the ONE warm accent; fills the primary call to action only
+  on-primary: "#0C3B2E"         # ink text on saffron; 6.26:1 (5.31:1 on the hover fill)
+  primary-deep: "#E39A2B"       # hover fill for the primary button
+  ink: "#0C3B2E"                # dark surfaces (closing panel, step discs), secondary-button border and text; 12.50:1 on white
+  emerald: "#1B6B50"            # links, active nav, focus rings, progress; 6.43:1 on white, 5.81:1 on paper, white-on-fill 6.43:1
+  emerald-deep: "#14513A"       # hover/deep emerald, chip and banner text; 7.74:1 on the mint tint
+  surface: "#ffffff"            # card
+  background: "#F7F3EA"         # paper
+  border: "#E6DFCE"
+  text: "#14211C"               # 15.00:1 on paper, 16.61:1 on white
+  text-muted: "#55645E"         # 5.63:1 on paper, 6.23:1 on white
+  chip-tint: "#DDEFE5"          # mint: chips, the success banner; emerald-deep on it 7.74:1
+  chip-text: "#14513A"
+  sky-tint: "#DCE8F2"           # subject/category tints, each paired with its own text colour
+  sky-text: "#173F63"           # 8.75:1
+  clay-tint: "#F6E1D8"
+  clay-text: "#7A3418"          # 7.15:1
+  lilac-tint: "#E7E1F2"
+  lilac-text: "#3C2F72"         # 8.93:1
+  saffron-tint: "#FCEBCB"
+  saffron-text: "#6B4506"       # 7.21:1
+  on-dark: "#E3EFE8"            # text on ink; 10.58:1
+  on-dark-muted: "#A9C5B8"      # secondary text on ink; 6.76:1
+  on-dark-line: "#2F5A4B"       # border of the ghost button on ink
+  brand: "#00A99D"              # logo teal — the logo artwork and the favicon only, never text or a button
+  success-line: "#B5D8C6"       # success banner border
   error: "#B4232A"
-  primary-deep: "#00564F"       # hover fill for primary buttons; 8.59:1 with white
-  chip-tint: "#E3F2EF"          # chips and the success banner; primary on it is 5.40:1
-  on-navy: "#E8F4F2"            # text on the dark closing panel; 15.30:1
-  on-navy-muted: "#8BA0B8"      # secondary text on navy; 6.41:1
-  on-navy-line: "#33506F"       # border of the ghost button on navy
-  success-line: "#B7DDD7"       # success banner border
   error-bg: "#FDECEC"           # error banner fill
   error-line: "#F3C4C6"         # error banner border
   error-text: "#9B1C22"         # on error-bg 7.12:1
-  warning-bg: "#FFF7E6"         # the /download "remove the old version" step
+  warning-bg: "#FFF7E6"         # the old /download "remove the old version" step (page retired; tokens kept)
   warning-line: "#F0DCB4"
   warning-text: "#8A6100"       # on warning-bg 5.20:1
 typography:
   display:
-    fontFamily: "IBM Plex Sans Arabic"
+    fontFamily: "Amiri"
     fontWeight: 700
-    fontSize: "clamp(32px, 5.5vw, 52px)"
-    lineHeight: 1.45
+    fontSize: "clamp(34px, 5.8vw, 55px)"
+    lineHeight: 1.4
   body:
     fontFamily: "IBM Plex Sans Arabic"
     fontWeight: 400
@@ -40,18 +51,25 @@ typography:
     fontFamily: "IBM Plex Sans Arabic"
     fontWeight: 600
     fontSize: 0.875rem
-  # Fluid roles. Inner pages (curriculum, download, blog) set their own h1/h2
-  # clamps within 2px of page-title and section-title; the canonical ones are here.
+  # Fluid roles. The display roles are Amiri 700 at line-height 1.4 and carry
+  # ~6% more size than the old Plex clamps, because Amiri sets smaller at the
+  # same size. Inner pages set their own h1/h2 clamps within 2px of
+  # page-title and section-title; the canonical ones are here.
   page-title:
+    fontFamily: "Amiri"
     fontWeight: 700
-    fontSize: "clamp(28px, 4.4vw, 42px)"
-    lineHeight: 1.35
+    fontSize: "clamp(30px, 4.7vw, 45px)"
+    lineHeight: 1.4
   headline:
+    fontFamily: "Amiri"
     fontWeight: 700
-    fontSize: "clamp(24px, 3.5vw, 34px)"
+    fontSize: "clamp(26px, 3.7vw, 36px)"
+    lineHeight: 1.4
   section-title:
+    fontFamily: "Amiri"
     fontWeight: 700
-    fontSize: "clamp(21px, 3vw, 28px)"
+    fontSize: "clamp(22px, 3.2vw, 29px)"
+    lineHeight: 1.4
   hero-lead:
     fontSize: "clamp(17px, 2.2vw, 20px)"
   lede:
@@ -85,11 +103,8 @@ typography:
 rounded:
   xs: 6px
   sm: 10px
-  md: 12px
-  md-plus: 14px
-  lg-minus: 16px
-  lg: 20px
-  xl: 24px
+  md: 14px
+  lg: 16px
   full: 999px
 spacing:
   xs: 6px
@@ -106,37 +121,37 @@ components:
     padding: "14px 28px"
   button-primary-hover:
     backgroundColor: "{colors.primary-deep}"
-  button-ghost:
+  button-secondary:
     backgroundColor: "{colors.surface}"
-    borderColor: "{colors.border}"
-    textColor: "{colors.text}"
+    borderColor: "{colors.ink}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.md}"
   chip:
     backgroundColor: "{colors.chip-tint}"
-    textColor: "{colors.primary}"
+    textColor: "{colors.chip-text}"
     rounded: "{rounded.full}"
   panel-dark:
-    backgroundColor: "{colors.text}"
-    textColor: "{colors.on-navy}"
-    rounded: "{rounded.xl}"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.on-dark}"
+    rounded: "{rounded.lg}"
   banner-success:
     backgroundColor: "{colors.chip-tint}"
     borderColor: "{colors.success-line}"
-    textColor: "{colors.primary}"
-    rounded: "{rounded.md-plus}"
+    textColor: "{colors.chip-text}"
+    rounded: "{rounded.md}"
   banner-error:
     backgroundColor: "{colors.error-bg}"
     borderColor: "{colors.error-line}"
     textColor: "{colors.error-text}"
-    rounded: "{rounded.md-plus}"
+    rounded: "{rounded.md}"
   card:
     backgroundColor: "{colors.surface}"
     borderColor: "{colors.border}"
-    rounded: "{rounded.xl}"
+    rounded: "{rounded.lg}"
   input:
     backgroundColor: "{colors.background}"
     borderColor: "{colors.border}"
-    rounded: "{rounded.sm}"
+    rounded: "{rounded.md}"
   nav-link:
     textColor: "{colors.text-muted}"
 ---
@@ -151,37 +166,41 @@ components:
 
 **Mode per surface:** Persuade (this site) — evidence-led, not hype-led. The in-app product (separate repo, shared color system) is Operate mode.
 
-**Reference sites:** None — no live research was run this session (built-in knowledge only, by user choice). This file documents the system as it already exists in `index.html`, not a net-new proposal.
+**Reference sites:** None — no live research was run this session (built-in knowledge only, by user choice). This file documented the system as it existed in `index.html` until 2026-12-10, when the user approved a new one, "Ink and saffron" (see the Decisions Log).
 
 **Key characteristics (what a visitor notices in five seconds):**
 - Real phone screenshots of the actual app, not illustration or stock photography
-- A single confident teal-on-white system, no gradients competing for attention
+- One confident ink-green and warm-paper system with a single saffron button per region, no gradients competing for attention
 - Feature cards are plain cards beside a real screenshot; the only numbers on the page are the three "how it works" steps
 - Copy states outcomes plainly ("lesson prep in minutes, not hours") — no "unlock the power of..." filler
-- RTL Arabic throughout, IBM Plex Sans Arabic at a readable line-height (1.75 body / 1.45 headline)
+- RTL Arabic throughout: IBM Plex Sans Arabic for reading at 1.75 line-height, Amiri for the hero and section titles at 1.4
 
 ## Colors
 
-**Strategy:** Restrained — one hue (teal) carries every interactive and brand moment; navy and a warm off-white neutral do the rest; aqua is reserved for AI-flavored accents.
+**Strategy:** Restrained — ink-green carries the dark surfaces and the secondary buttons, emerald carries every link and focus state, warm paper is the ground, and saffron is the single warm accent, spent only on the primary call to action.
 
 **Light or dark:** Light only, deliberately. The use scene is a teacher skimming this page on a phone in daylight to decide whether to try the app — not a low-light "dev tool" context. The in-app product (different mode, different scene) has its own light/dark handling; this marketing site does not need to match it.
 
 Named rules:
-- `primary` (`#006D65`) carries every interactive element: links, buttons, active nav state, focus rings.
-- `brand` (`#00A99D`, the literal logo hue) is decoration-only — used for the header mark's background and nothing that carries text, because it fails WCAG AA as a text color (2.93:1).
-- `accent` (aqua `#34D6C6`) marks "AI is doing something" moments: the lead phone's dot in the header mark, the closing panel's CTA button, active pagination dots. It never carries body text.
-- `text-muted` (`#5C6675`) is for secondary copy only; primary copy always uses `text` (navy) or white-on-teal, never gray-on-gray.
-- Dark surfaces (the closing CTA panel) use `navy` as a solid fill with white/aqua text — not a lightness-inverted version of the light palette, a deliberate dark card sitting inside an otherwise light page.
-- On that panel the only text colors are `on-navy` (`#E8F4F2`, headings and button text) and `on-navy-muted` (`#8BA0B8`, the supporting line); `on-navy-line` (`#33506F`) is the ghost button's border there.
-- Form results are banners: success reuses `chip-tint` with `success-line` and `primary` text; errors use `error-bg`, `error-line` and `error-text`. `warning-*` is used once, for the `/download` step that tells people to remove an old install, and is not decoration.
+- `primary` (saffron `#F2A93B`) fills the primary call to action and nothing else: text on it is `ink` (`#0C3B2E`, 6.26:1; 5.31:1 on the hover fill `#E39A2B`). One saffron button per viewport region (the header, the hero row, the closing panel are separate regions). It is never text, a border, a link, a divider or a decorative wash.
+- `ink` (`#0C3B2E`) is the dark surface (closing panel, step discs, blog-card number band, walkthrough frame, the question assistant's launcher and user bubble) and the secondary button: white or transparent fill, 1.5px `ink` border, `ink` text (12.50:1 on white).
+- `emerald` (`#1B6B50`) carries links, the active nav and tab, focus rings, list markers and progress: 6.43:1 on white, 5.81:1 on paper, and white on an emerald fill is 6.43:1. `emerald-deep` (`#14513A`) is its hover and the text on `chip-tint` (7.74:1).
+- `background` is paper (`#F7F3EA`), `surface` white, `border` `#E6DFCE`. Primary copy is `text` (`#14211C`, 15.00:1 on paper); `text-muted` (`#55645E`, 5.63:1 on paper, 5.21:1 on the mint tint) is for secondary copy only, never gray-on-gray for primary copy.
+- The tints are chips and banners, each with its own text colour: mint `#DDEFE5` / `#14513A`, sky `#DCE8F2` / `#173F63` (8.75:1), clay `#F6E1D8` / `#7A3418` (7.15:1), lilac `#E7E1F2` / `#3C2F72` (8.93:1), saffron tint `#FCEBCB` / `#6B4506` (7.21:1). Only mint is used on the site today; the others are reserved for subject/category labels and must be used as these pairs.
+- Dark surfaces use `ink` as a solid fill, not navy and not a lightness-inverted version of the light palette — a deliberate dark card sitting inside an otherwise light page. On it the only text colours are `on-dark` (`#E3EFE8`, 10.58:1, headings and button text) and `on-dark-muted` (`#A9C5B8`, 6.76:1, the supporting line); `on-dark-line` (`#2F5A4B`) is the ghost button's border there (a line, not the only cue: the label is 10.58:1).
+- `brand` (`#00A99D`, the literal logo hue) is the logo artwork and the favicon only (the logo SVG files are intentionally not recoloured). It is not used for text, buttons, rules or washes; it fails WCAG AA as text (2.93:1). The old aqua `#34D6C6` accent is retired: its roles went to saffron (the video play button, the walkthrough tap prompt) or `on-dark` / `emerald` (numerals on ink, the closing-panel marks, focus ring on ink).
+- Form results are banners: success is `chip-tint` with `success-line` and `emerald-deep` text; errors use `error-bg`, `error-line` and `error-text` (7.12:1). `warning-*` was used once, for the retired `/download` step that told people to remove an old install, and is kept as a token, not decoration.
+- Non-text contrast, known: a saffron button against paper is 1.80:1, below the 3:1 WCAG 1.4.11 asks of a component boundary. The button is identified by its 6.26:1 label, not its edge; do not add a drop shadow to compensate.
 
 ## Typography
 
-IBM Plex Sans Arabic is doing double duty as both display and body voice right now — functional, legible, RTL-correct, and *not* the ecosystem's most overused face the way Inter is for Latin (the pool of well-designed free Arabic webfonts is much smaller, so this carve-out is real, not a shortcut). Line-height is deliberately generous (1.75 body, 1.45 for `h1`) because Arabic is a connected script and tight leading crowds the joins and diacritics — this is stated explicitly in the source CSS and should not be "optimized" down by anyone who hasn't checked a real Arabic paragraph at the new value.
+Two voices. **Amiri 700** (Google Fonts, `display=swap`, loaded with the same `css2` request as Plex) sets the display moments only: the hero `h1`, page titles (`h1` on curriculum, blog, Academy and privacy pages) and the large section titles (the homepage `h2`s, `.post h2`, `.sem > h2`, `.academy-section h2`), always at line-height 1.4. **IBM Plex Sans Arabic** sets everything else — functional, legible, RTL-correct, and *not* the ecosystem's most overused face the way Inter is for Latin. Amiri sets smaller than Plex at the same size, so the display clamps carry about 6% more size than they used to (`display` 34-55px, was 32-52px); the fallback stack is Amiri, then IBM Plex Sans Arabic, then `serif`. Amiri is not used under about 21px, and never for buttons, chips, labels or body copy.
 
-**Type scale.** Fluid roles (`display`, `page-title`, `headline`, `section-title`, `hero-lead`, `lede`) carry headings and lead paragraphs; below them the CSS uses fixed steps from `micro` (12px) to `title-lg` (22px). Most UI text is `label` (14px) or `compact` (15px), and the paragraphs in feature cards, steps and FAQ answers are `body-sm` (15.5px). Three one-offs are deliberately not tokens: 12.5px (the curriculum `.lbl`), 14.5px (curriculum pills) and `.92em` (inline code in blog posts). The curriculum, download and blog pages each set their own h1/h2 clamp within 2px of `page-title` and `section-title`; that drift is known and left alone.
+Body line-height is deliberately generous (1.75) because Arabic is a connected script and tight leading crowds the joins and diacritics — this is stated explicitly in the source CSS and should not be "optimized" down by anyone who hasn't checked a real Arabic paragraph at the new value. Display line-height is 1.4, which leaves room for the shadda and damma in headings like «حضّر حصّتك».
 
-**Open decision — explored, not yet adopted:** giving `h1`/hero moments a distinct display face (Markazi Text or El Messiri, see Decisions Log) while keeping every other role on IBM Plex Sans Arabic. Do not implement either without a live Google Fonts check first — this session did not verify availability.
+**Type scale.** Fluid roles (`display`, `page-title`, `headline`, `section-title`, `hero-lead`, `lede`) carry headings and lead paragraphs; below them the CSS uses fixed steps from `micro` (12px) to `title-lg` (22px). Most UI text is `label` (14px) or `compact` (15px), and the paragraphs in feature cards, steps and FAQ answers are `body-sm` (15.5px). Three one-offs are deliberately not tokens: 12.5px (the curriculum `.lbl`), 14.5px (curriculum pills) and `.92em` (inline code in blog posts). The curriculum, blog and Academy pages each set their own h1/h2 clamp within 2px of `page-title` and `section-title`; that drift is known and left alone.
+
+**Decided 2026-12-10:** the display face question (Markazi Text or El Messiri, open since 2026-09-28) is closed in favour of Amiri, which `editorial.html` already used. No other display face is to be added.
 
 ## Layout
 
@@ -191,43 +210,40 @@ Mobile: the three-screenshot hero row becomes a horizontal snap-scroll strip rat
 
 ## Elevation & Depth
 
-Shadows are offset and soft, never a zero-offset glow: phone screenshots use `0 14px 26px -6px rgba(11,27,51,.22)` with a negative spread that pulls the blur in from the edges. Cards use a 1px border (`--border`) plus this same soft-shadow family, not a flat drop-shadow-only look.
+Flat. Depth comes from the 1px `border` (`#E6DFCE`) on white cards against the paper ground, not from shadow. The one exception is a very soft offset shadow under phone screenshots and the blog's app stills: `0 10px 24px -12px rgba(12,59,46,.18)` (ink-tinted, negative spread, never a zero-offset glow). Cards, the hero video, panels, the mobile menu and the question assistant's launcher carry no heavy shadow; the assistant's panel keeps the same soft one because it floats over the page.
 
 ## Shapes
 
 - `xs` (6px) — focus rings on text links, inline code
-- `sm` (10px) — small buttons, the menu button, social icons, search fields
-- `md` (12px) — primary/secondary buttons, form fields, blog tabs
-- `md-plus` (14px) — curriculum unit cards and the jump-nav panel, form result banners, blog timeline items
-- `lg-minus` (16px) — how-it-works steps, FAQ items, download steps, blog callouts (`.tldr`, `.toc`), the curriculum closing panel
-- `lg` (20px) — homepage feature cards, blog-strip cards, the video, download screenshots
-- `xl` (24px) — phone screenshot frames, the dark closing panel, the feedback card
-- `full` (999px) — pills (`.beta`, `.eyebrow`, `.term`), pagination dots; circles (`50%`) for step number badges
+- `sm` (10px) — inner details only: the video pause toggle, blockquotes inside a post
+- `md` (14px) — every button (primary and secondary, header and card-sized), form fields, chat input, form result banners, social icon buttons, blog tabs
+- `lg` (16px) — cards and panels: homepage feature cards, steps, FAQ items, blog-strip and post cards, curriculum unit/subject tiles and the jump-nav, the video and hero video frames, phone screenshot frames, the dark closing panel, the feedback card, the question assistant panel, blog callouts (`.tldr`, `.toc`)
+- `full` (999px) — chips and pills (`.beta`, `.eyebrow`, `.term`, `.tag`, prompt-code labels), pagination dots; circles (`50%`) for step number badges and the assistant's launcher
 
-Two curriculum values are one-offs and not tokens: 13px on the curriculum index tiles and 3px on that stylesheet's focus ring.
+Two one-offs are not tokens: 12px on the Academy tip rows and the walkthrough tap ring, and 2-4px on the `editorial.html` code chips.
 
-Nested elements keep inner radius smaller than outer (e.g. a 24px card never contains an element with an equal or larger radius).
+Nested elements keep inner radius smaller than outer (e.g. a 16px card never contains an element with a 16px or larger radius).
 
 ## Components
 
-- **button-primary**: solid teal-ink fill, white text, 12px radius. Hover darkens to `#00564F` (never a gradient). Focus-visible gets a 3px teal outline offset 3px.
-- **button-ghost**: white fill, bordered, navy text; hover only changes border/text color to teal-ink — no background shift.
-- **chip** (`.eyebrow`, `.beta`): light teal tint background, teal-ink text, full radius. Functional labels (audience targeting, trial status), not decoration — see Do's and Don'ts on the kicker pattern.
-- **card** (`.feat`, `.faq-item`, `.ask`): white surface, 1px border, soft shadow, 16–24px radius (`.faq-item` 16, `.feat` 20, `.ask` 24). Never nested inside another card.
-- **panel-dark** (`.closing`): navy fill, `on-navy` text, 24px radius; the aqua primary button is the one place aqua carries a button.
-- **subject tile, held** (`ul.cards .soon` on `/manhaj`): the same 13px-radius tile as a published subject but with no white fill and a muted name, a non-link `div` that says «نتاجات التعلّم قريبًا». It marks a subject the app has whose learning outcomes are not published yet; it never gets a URL, a sitemap entry or a link.
-- **banner-success / banner-error** (`.say.ok`, `.say.bad`): the result of a form submit, 14px radius, colors per Colors above.
-- **input**: warm-gray background (not white), border, 12–16px padding; focus gets the same 3px teal outline as buttons.
-- **nav-link**: muted gray, hovers to teal-ink; current section is not otherwise marked (single-page site, no active-route state needed).
-- **question assistant** (`.iqchat-*`, `ask.js` / `ask.css`; every class is prefixed `iqchat-` because the page already uses `.ask` for the suggestion card): a round 56px launcher in teal-ink with a white hand-built bubble icon, bottom-left of the viewport (`inset-inline-end` on this RTL page); it opens a `card` panel (24px radius, 360px wide on desktop, a full-width bottom sheet at 640px and below) with a white bot bubble (1px border, 16px radius), a teal-ink user bubble with white text, `chip` starter questions, the `input` and `button-primary` styles for the form, and the `banner-error` colours for a notice. Every standalone tap target (chips, links, buttons) is at least 44px; the one exception is a link inside the running text of an answer (`.iqchat-link`, about 27px tall), which is an inline text link. Focus rings follow the usual 3px teal outline, offset 3px, with documented exceptions: the notice link's ring is `error-text` (`#9B1C22`) because it sits on the red notice, and in the compact layout the close button's ring uses offset 0 and the chips' a 2px offset, so the rings stay inside the panel (`overflow: hidden`). Short screens (up to 520px high, and phone sheets up to 600px high) tighten the layout: the chips become one scrolling row and the log gives space first, so the title, the input and the AI/privacy line under it stay visible; the line is never clipped. Where the panel covers the site header (measured at 1280px wide with the 85px header; the header's own wrap at about 720-1000px is not accounted for): on a desktop-width window (over 640px) the 360px card covers the header's left-hand buttons, before the first question, at window heights of about 521-559px and again below about 429px (and the header band at 521-580px and below about 450px); it clears them at 429-520px, where the compact layout applies, and from 560px (buttons) / 581px (band) upward; once a conversation has filled the card it covers the buttons at every height below about 641px and the band below about 661px, the compact range included; the phone sheet (640px wide or less) stays under the 70px header at 353px of height and above, and covers it at 352px and below, because under that the privacy line would not fit otherwise. The panel must set `padding: 0`, because the page's global `section{padding:64px 0}` would otherwise apply to it. A link inside an answer (only to https://iqrra.com, https://www.iqrra.com and https://app.iqrra.com, built from the reply's text by `linkify` in `ask.js`) is `.iqchat-link`: teal-ink, underlined, with the usual 3px ring at offset 3px, opening in a new tab. The open animation is 200ms (a fade and an 8px rise) and is off under `prefers-reduced-motion`; the launcher also fades its colour on hover over 150ms, off under the same setting. It is hidden when printing.
+- **button-primary**: solid saffron fill, `ink` text, 14px radius. Hover darkens to `#E39A2B` (never a gradient). Focus-visible gets a 3px emerald outline offset 3px (on the ink panel the ring is `on-dark`). One per viewport region.
+- **button-secondary** (ghost): white or transparent fill, 1.5px `ink` border, `ink` text, 14px radius; hover only changes border/text colour to `emerald` — no background shift (the blog prompt-card copy button is the one that fills `ink` on hover). On the ink panel it is transparent with an `on-dark-line` border and `on-dark` text.
+- **chip** (`.eyebrow`, `.beta`): mint tint background, `emerald-deep` text, full radius. Functional labels (audience targeting, trial status), not decoration — see Do's and Don'ts on the kicker pattern.
+- **card** (`.feat`, `.faq-item`, `.ask`, `.step`): white surface, 1px `border`, no shadow, 16px radius. Never nested inside another card.
+- **panel-dark** (`.closing`): `ink` fill, `on-dark` text, 16px radius; its call to action is the same saffron primary button as everywhere else (saffron on ink is 6.26:1 as a boundary).
+- **subject tile, held** (`ul.cards .soon` on `/manhaj`): the same 16px-radius tile as a published subject but with no white fill and a muted name, a non-link `div` that says «نتاجات التعلّم قريبًا». It marks a subject the app has whose learning outcomes are not published yet; it never gets a URL, a sitemap entry or a link.
+- **banner-success / banner-error** (`.say.ok`, `.say.bad`): the result of a form submit, 14px radius, colours per Colors above.
+- **input**: paper background (not white), `border`, 14px radius, 12–16px padding; focus gets the same 3px emerald outline as buttons.
+- **nav-link**: muted, hovers to `emerald`; current section is not otherwise marked (single-page site, no active-route state needed).
+- **question assistant** (`.iqchat-*`, `ask.js` / `ask.css`; every class is prefixed `iqchat-` because the page already uses `.ask` for the suggestion card): a round 56px launcher in `ink` with an `on-dark` hand-built bubble icon (not saffron: the page already has its saffron button), bottom-left of the viewport (`inset-inline-end` on this RTL page); it opens a `card` panel (16px radius, 360px wide on desktop, a full-width bottom sheet at 640px and below) with a white bot bubble (1px border, 16px radius), an `ink` user bubble with white text, `chip` starter questions, the `input` and `button-primary` (saffron) styles for the form, and the `banner-error` colours for a notice. Every standalone tap target (chips, links, buttons) is at least 44px; the one exception is a link inside the running text of an answer (`.iqchat-link`, about 27px tall), which is an inline text link. Focus rings follow the usual 3px emerald outline, offset 3px, with documented exceptions: the notice link's ring is `error-text` (`#9B1C22`) because it sits on the red notice, and in the compact layout the close button's ring uses offset 0 and the chips' a 2px offset, so the rings stay inside the panel (`overflow: hidden`). Short screens (up to 520px high, and phone sheets up to 600px high) tighten the layout: the chips become one scrolling row and the log gives space first, so the title, the input and the AI/privacy line under it stay visible; the line is never clipped. Where the panel covers the site header (measured at 1280px wide with the 85px header; the header's own wrap at about 720-1000px is not accounted for): on a desktop-width window (over 640px) the 360px card covers the header's left-hand buttons, before the first question, at window heights of about 521-559px and again below about 429px (and the header band at 521-580px and below about 450px); it clears them at 429-520px, where the compact layout applies, and from 560px (buttons) / 581px (band) upward; once a conversation has filled the card it covers the buttons at every height below about 641px and the band below about 661px, the compact range included; the phone sheet (640px wide or less) stays under the 70px header at 353px of height and above, and covers it at 352px and below, because under that the privacy line would not fit otherwise. The panel must set `padding: 0`, because the page's global `section{padding:64px 0}` would otherwise apply to it. A link inside an answer (only to https://iqrra.com, https://www.iqrra.com and https://app.iqrra.com, built from the reply's text by `linkify` in `ask.js`) is `.iqchat-link`: emerald, underlined, with the usual 3px ring at offset 3px, opening in a new tab. The open animation is 200ms (a fade and an 8px rise) and is off under `prefers-reduced-motion`; the launcher also fades its colour on hover over 150ms, off under the same setting. It is hidden when printing.
 
 ## Do's and Don'ts
 
-- Do: keep every new interactive element on the `primary` (teal-ink) token — do not introduce a second "brand" color for buttons.
+- Do: keep every new button on the two button styles (saffron primary, ink-bordered secondary) and every new link on `emerald` — do not introduce a second "brand" colour for buttons. Saffron is for the primary call to action only: no saffron text, borders, badges or backgrounds, and at most one saffron button per viewport region.
 - Do: use real product screenshots for anything claiming "this is what the app does" — never a mockup, illustration, or stock photo standing in for the product.
 - Do: keep body line-height ≥1.7 for Arabic paragraphs; do not tighten it to match a Latin-typography instinct.
 - Do: give each major section its own device (screenshot, counter-badge) rather than repeating the same icon-in-circle card shape site-wide.
-- Don't: add a gradient CTA button, a purple/violet accent, or a second unrelated brand hue.
+- Don't: add a gradient CTA button, a purple/violet accent, or a second unrelated brand hue. Do not use the logo teal `#00A99D` or the retired aqua `#34D6C6` for anything that carries text or a button.
 - Don't: add emoji as icons or bullet points anywhere on this page — every icon on the page today is either a real screenshot or a hand-built SVG mark (the header logo), and that's the standard to hold.
 - Don't: let a stock illustrated "character" template (the kind every AI-tool landing page reaches for) replace the screenshot-led hero — if a custom illustration is added, it must be commissioned/drawn in this palette, restrained in size, and never the load-bearing hero visual.
 - Don't: stack a new kicker pill above every heading by default — `.eyebrow` above `h1` is already present and accepted (it states real audience targeting), but it shouldn't propagate to `h2`s without a reason.
@@ -263,3 +279,4 @@ Nested elements keep inner radius smaller than outer (e.g. a 24px card never con
 | 2026-10-26 | The home page gets a question assistant: a round teal launcher bottom-left and a card panel, no new colour, no emoji, hand-built icons, nothing animated except a 200ms fade-and-rise on open and the launcher's 150ms colour transition on hover. Starter questions cover what it is, which grades and subjects, and whether it is free (the three questions the spec names; which questions visitors actually ask most has not been measured). Replies are plain text only, and a notice reuses the form-error banner colours with a link to the suggestion form | A short answer in place is quicker than reading the whole page for the few things most visitors want to know (what it is, which grades, whether it is free). It follows the existing system rather than adding to it, which is why this row is the only change to DESIGN.md besides the component line. The launcher sits bottom-left because the page is RTL and its primary actions are on the right |
 | 2026-10-27 | The Android app is on Google Play: every Android link goes straight to the store listing. Header button «حمّل تطبيق أندرويد» (phones: «التطبيق») on every page, the hero's text link «تطبيق أندرويد متوفر الآن على Google Play ←», the FAQ, the blog closings, and the `#android` card, which swaps the email form for one primary «حمّل التطبيق من Google Play» button and an iPhone line pointing to the browser version. `/download` and `/app.apk` redirect (temporary) to the listing; `download.html`, `curriculum.jpg` and `plan-edit.jpg` are deleted | The app passed closed testing and is public. The card keeps the `#android` id because older posts and shares link to it. The store link is a plain on-brand button, not Google's badge artwork, so it matches the page's one-button-style rule and carries no third-party image. The early-access form goes because its job (invites, launch notice) is done; `api/waitlist.mjs` and the collected contacts stay for the app's admin mailer |
 | 2026-10-28 | Phones (≤640px, not iPhone/iPad) get a solid «حمّل التطبيق» button first in the hero row, linking to Google Play; «ابدأ الآن» becomes the outlined second button there and «تصفَّح المناهج» leaves the row (it stays in the menu). iPhones (an inline script adds `.ios` before paint) and desktop keep the old pair | On a phone the only app links were inside the menu and a text line ~1,240px down, so an Android teacher had no visible way to get the app. The header still shows «ابدأ الآن», so the web trial keeps a solid button on screen; one solid button per row still holds in the hero. The app is Android-only, so an iPhone must never be offered it |
+| 2026-12-10 | The user approved a new visual system, "Ink and saffron" (حبر وزعفران), replacing teal-and-navy: ink `#0C3B2E` dark surfaces and secondary buttons, saffron `#F2A93B` for the primary call to action only, emerald `#1B6B50` links and focus, paper `#F7F3EA`; 16px cards, 14px buttons and inputs, no heavy shadows; Amiri 700 for the hero and large titles, IBM Plex Sans Arabic elsewhere. The logo is intentionally unchanged (logo SVGs, favicon and the existing `img/` share cards keep the old teal and navy until redrawn) | Brand direction approved by the user in chat; DESIGN.md updated in the same change. Supersedes the 2026-10-04 palette decision, the 2026-09-28 open display-font decision (Amiri adopted, already used by `editorial.html`) and the aqua accent. Contrast pairs for every new text/background pair are recorded under Colors |

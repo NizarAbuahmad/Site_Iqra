@@ -4,7 +4,7 @@
    the file works on its own. Light mode only, like the site. */
 
 .iqchat, .iqchat * { box-sizing: border-box; }
-.iqchat { font-family: inherit; color: var(--navy, #0B1B33); }
+.iqchat { font-family: inherit; color: var(--text, #14211C); }
 
 /* Launcher: round, 56px, bottom-left on this RTL page (= inline-end). Hidden
    while the panel is open: the panel's own close button replaces it. */
@@ -12,16 +12,16 @@
   position: fixed; inset-block-end: max(16px, env(safe-area-inset-bottom)); inset-inline-end: 16px; z-index: 20;
   display: flex; align-items: center; justify-content: center;
   width: 56px; height: 56px; padding: 0; border: 0; border-radius: 50%; cursor: pointer;
-  background: var(--teal-ink, #006D65); color: #fff;
-  box-shadow: 0 14px 26px -6px rgba(11, 27, 51, .22);
+  background: var(--ink, #0C3B2E); color: var(--on-dark, #E3EFE8);
+  box-shadow: 0 10px 24px -12px rgba(12, 59, 46, .18);
   transition: background-color .15s ease-out;
 }
-.iqchat-launcher:hover { background: #00564F; }
-.iqchat-launcher:focus-visible { outline: 3px solid var(--teal-ink, #006D65); outline-offset: 3px; }
+.iqchat-launcher:hover { background: var(--emerald-deep, #14513A); }
+.iqchat-launcher:focus-visible { outline: 3px solid var(--emerald, #1B6B50); outline-offset: 3px; }
 .iqchat-launcher svg { width: 26px; height: 26px; }
 .iqchat-launcher[aria-expanded="true"] { display: none; }
 
-/* Panel: a card (24px), 360px, anchored where the launcher was. */
+/* Panel: a card (16px), 360px, anchored where the launcher was. */
 .iqchat-panel {
   position: fixed; inset-block-end: max(16px, env(safe-area-inset-bottom)); inset-inline-end: 16px; z-index: 21;
   display: flex; flex-direction: column;
@@ -30,35 +30,35 @@
   width: min(360px, calc(100vw - 32px));
   max-height: min(560px, calc(100vh - 32px));   /* fallback for browsers without dvh */
   max-height: min(560px, calc(100dvh - 32px));
-  background: var(--card, #fff); border: 1px solid var(--border, #E6E3DB); border-radius: 24px; overflow: hidden;
-  box-shadow: 0 14px 26px -6px rgba(11, 27, 51, .22);
+  background: var(--card, #fff); border: 1px solid var(--border, #E6DFCE); border-radius: 16px; overflow: hidden;
+  box-shadow: 0 10px 24px -12px rgba(12, 59, 46, .18);
   animation: iqchat-in .2s ease-out;
 }
 .iqchat-panel[hidden] { display: none; }
 @keyframes iqchat-in { from { opacity: 0; transform: translateY(8px); } }
 
-.iqchat-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px 10px; border-bottom: 1px solid var(--border, #E6E3DB); }
+.iqchat-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px 10px; border-bottom: 1px solid var(--border, #E6DFCE); }
 .iqchat-title { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.4; }
 .iqchat-close {
   display: flex; align-items: center; justify-content: center; flex: none;
   width: 44px; height: 44px; margin: -6px; padding: 0; border: 0; border-radius: 10px; background: transparent;
-  color: var(--navy, #0B1B33); cursor: pointer;
+  color: var(--text, #14211C); cursor: pointer;
 }
-.iqchat-close:hover { color: var(--teal-ink, #006D65); }
-.iqchat-close:focus-visible { outline: 3px solid var(--teal-ink, #006D65); outline-offset: 3px; }
+.iqchat-close:hover { color: var(--emerald, #1B6B50); }
+.iqchat-close:focus-visible { outline: 3px solid var(--emerald, #1B6B50); outline-offset: 3px; }
 .iqchat-close svg { width: 22px; height: 22px; }
 
 .iqchat-log { flex: 1 1 auto; display: flex; flex-direction: column; gap: 10px; min-height: 120px; padding: 16px; overflow-y: auto; overscroll-behavior: contain; }
 .iqchat-msg { max-width: 88%; padding: 10px 14px; border-radius: 16px; font-size: 15.5px; line-height: 1.75; overflow-wrap: anywhere; white-space: pre-wrap; }
-.iqchat-bot { align-self: flex-start; background: var(--card, #fff); border: 1px solid var(--border, #E6E3DB); }
+.iqchat-bot { align-self: flex-start; background: var(--card, #fff); border: 1px solid var(--border, #E6DFCE); }
 /* A link inside an answer (only links to https://iqrra.com, https://www.iqrra.com and https://app.iqrra.com are made; see linkify in ask.js). */
-.iqchat-link { color: var(--teal-ink, #006D65); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
-.iqchat-link:focus-visible { outline: 3px solid var(--teal-ink, #006D65); outline-offset: 3px; border-radius: 4px; }
-.iqchat-user { align-self: flex-end; background: var(--teal-ink, #006D65); color: #fff; }
-.iqchat-typing { color: var(--muted, #5C6675); }
+.iqchat-link { color: var(--emerald, #1B6B50); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.iqchat-link:focus-visible { outline: 3px solid var(--emerald, #1B6B50); outline-offset: 3px; border-radius: 4px; }
+.iqchat-user { align-self: flex-end; background: var(--ink, #0C3B2E); color: #fff; }
+.iqchat-typing { color: var(--muted, #55645E); }
 /* A notice is the site's error banner: tint + border + text, so the colour is
    never the only signal (the words say it too). Its link's focus ring is the
-   banner's own red (#9B1C22), not teal: teal on the red tint would not read. */
+   banner's own red (#9B1C22), not emerald: emerald on the red tint would not read. */
 .iqchat-notice { align-self: stretch; max-width: 100%; background: #FDECEC; border: 1px solid #F3C4C6; border-radius: 14px; color: #9B1C22; font-size: 15px; line-height: 1.6; }
 .iqchat-notice p { margin: 8px 0 0; }
 .iqchat-notice a { display: flex; align-items: center; width: fit-content; min-height: 44px; color: inherit; font-weight: 600; text-underline-offset: 3px; }
@@ -68,31 +68,31 @@
 .iqchat-chips[hidden] { display: none; }
 .iqchat-chip {
   min-height: 44px; padding: 8px 14px; border: 0; border-radius: 999px; cursor: pointer;
-  background: #E3F2EF; color: var(--teal-ink, #006D65); font: inherit; font-size: 14px; font-weight: 600;
+  background: var(--mint, #DDEFE5); color: var(--emerald-deep, #14513A); font: inherit; font-size: 14px; font-weight: 600;
 }
-.iqchat-chip:hover { box-shadow: inset 0 0 0 1px var(--teal-ink, #006D65); }
-.iqchat-chip:focus-visible { outline: 3px solid var(--teal-ink, #006D65); outline-offset: 3px; }
+.iqchat-chip:hover { box-shadow: inset 0 0 0 1px var(--emerald, #1B6B50); }
+.iqchat-chip:focus-visible { outline: 3px solid var(--emerald, #1B6B50); outline-offset: 3px; }
 
-.iqchat-form { padding: 12px 16px 0; border-top: 1px solid var(--border, #E6E3DB); }
+.iqchat-form { padding: 12px 16px 0; border-top: 1px solid var(--border, #E6DFCE); }
 .iqchat-label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; }
 .iqchat-row { display: flex; gap: 8px; }
 .iqchat-input {
   flex: 1 1 auto; min-width: 0; padding: 12px 14px;
-  background: var(--bg, #F6F5F1); border: 1px solid var(--border, #E6E3DB); border-radius: 12px;
-  color: var(--navy, #0B1B33); caret-color: var(--teal-ink, #006D65); font: inherit; font-size: 16px;
+  background: var(--bg, #F7F3EA); border: 1px solid var(--border, #E6DFCE); border-radius: 14px;
+  color: var(--text, #14211C); caret-color: var(--emerald, #1B6B50); font: inherit; font-size: 16px;
 }
-.iqchat-input:focus { outline: 3px solid var(--teal-ink, #006D65); outline-offset: 3px; border-color: var(--teal-ink, #006D65); }
+.iqchat-input:focus { outline: 3px solid var(--emerald, #1B6B50); outline-offset: 3px; border-color: var(--emerald, #1B6B50); }
 .iqchat-send {
-  flex: none; min-height: 44px; padding: 0 18px; border: 1px solid transparent; border-radius: 12px; cursor: pointer;
-  background: var(--teal-ink, #006D65); color: #fff; font: inherit; font-size: 15px; font-weight: 600;
+  flex: none; min-height: 44px; padding: 0 18px; border: 1.5px solid transparent; border-radius: 14px; cursor: pointer;
+  background: var(--saffron, #F2A93B); color: var(--ink, #0C3B2E); font: inherit; font-size: 15px; font-weight: 600;
 }
-.iqchat-send:hover { background: #00564F; }
-.iqchat-send:focus-visible { outline: 3px solid var(--teal-ink, #006D65); outline-offset: 3px; }
+.iqchat-send:hover { background: var(--saffron-deep, #E39A2B); }
+.iqchat-send:focus-visible { outline: 3px solid var(--emerald, #1B6B50); outline-offset: 3px; }
 .iqchat-send[disabled] { opacity: .6; cursor: default; }
 
-.iqchat-fine { margin: 0; padding: 8px 16px 6px; color: var(--muted, #5C6675); font-size: 13px; line-height: 1.5; }
+.iqchat-fine { margin: 0; padding: 8px 16px 6px; color: var(--muted, #55645E); font-size: 13px; line-height: 1.5; }
 /* The link sits on its own line so its hit area can be 44px tall. */
-.iqchat-fine a { display: flex; align-items: center; width: fit-content; min-height: 44px; color: var(--teal-ink, #006D65); }
+.iqchat-fine a { display: flex; align-items: center; width: fit-content; min-height: 44px; color: var(--emerald, #1B6B50); }
 
 /* Phones: a sheet across the bottom of the screen. */
 @media (max-width: 640px) {
@@ -100,7 +100,7 @@
     inset-inline: 0; inset-block-end: 0; width: auto;
     max-height: min(82vh, 620px, calc(100vh - 80px));   /* fallback for browsers without dvh; 80px: the sticky header */
     max-height: min(82dvh, 620px, calc(100dvh - 80px));
-    border-radius: 24px 24px 0 0; border-inline-width: 0; border-block-end-width: 0;
+    border-radius: 16px 16px 0 0; border-inline-width: 0; border-block-end-width: 0;
     padding-block-end: env(safe-area-inset-bottom);
   }
 }
