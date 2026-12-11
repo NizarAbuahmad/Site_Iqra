@@ -23,8 +23,8 @@ from bidi.algorithm import get_display
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1200, 630
-# Ink and saffron (DESIGN.md): ink ground, on-dark text, on-dark muted line.
-INK, ON_DARK, MUTED = (12, 59, 46), (227, 239, 232), (169, 197, 184)
+# Indigo and coral (DESIGN.md): ink ground, on-dark text, on-dark muted line.
+INK, ON_DARK, MUTED = (30, 27, 94), (238, 236, 255), (182, 177, 255)
 FONT = r"C:\Windows\Fonts\segoeuib.ttf"
 LOGO = "img/logo-lockup-white.png"
 OUT_DIR = "img/og"
@@ -44,7 +44,7 @@ def ar(t):
 def background():
     base = Image.new("RGB", (W, H), INK)
     glow = Image.new("RGB", (W, H), INK)
-    ImageDraw.Draw(glow).ellipse([-120, 60, 700, 720], fill=(21, 82, 64))
+    ImageDraw.Draw(glow).ellipse([-120, 60, 700, 720], fill=(44, 40, 120))
     return Image.blend(base, glow.filter(ImageFilter.GaussianBlur(110)), 0.85)
 
 
@@ -77,7 +77,7 @@ def card(post):
     f_k = ImageFont.truetype(FONT, 25)
     kicker = ar(post["kicker"])
     kw = d.textlength(kicker, font=f_k)
-    d.rounded_rectangle([RIGHT - kw - 30, 70, RIGHT, 125], 27, fill=(31, 84, 67))
+    d.rounded_rectangle([RIGHT - kw - 30, 70, RIGHT, 125], 27, fill=(53, 49, 138))
     d.text((RIGHT - kw - 15, 80), kicker, font=f_k, fill=ON_DARK)
 
     # Title, right-aligned.

@@ -6,7 +6,7 @@
 main{padding-top:8px}
 .lede{font-size:18px; color:var(--muted); margin:0 0 28px; max-width:64ch}
 .post-kicker{
-  display:inline-block; background:var(--mint); color:var(--emerald-deep);
+  display:inline-block; background:var(--tint); color:var(--indigo-deep);
   font-size:14px; font-weight:600; padding:5px 13px; border-radius:999px;
 }
 .post-meta{color:var(--muted); font-size:14px; margin:10px 0 0}
@@ -19,7 +19,7 @@ main{padding-top:8px}
   border:1px solid var(--border); border-radius:16px; padding:28px;
   transition:border-color .2s;
 }
-.post-card a:hover{border-color:var(--emerald)}
+.post-card a:hover{border-color:var(--indigo)}
 .post-card h2{margin:12px 0 8px; font-size:22px; line-height:1.5}
 .post-card p{margin:0; color:var(--muted)}
 
@@ -40,8 +40,8 @@ main{padding-top:8px}
   padding:11px 18px; border-radius:14px; background:var(--card);
   border:1.5px solid var(--ink); color:var(--ink); transition:border-color .2s,color .2s;
 }
-.tab:hover{border-color:var(--emerald); color:var(--emerald)}
-.tab.is-on{background:var(--emerald); border-color:var(--emerald); color:#fff}
+.tab:hover{border-color:var(--indigo); color:var(--indigo)}
+.tab.is-on{background:var(--indigo); border-color:var(--indigo); color:#fff}
 
 .pset{margin-top:22px}
 .pset-intro{color:var(--muted); margin:0 0 18px; max-width:66ch}
@@ -54,14 +54,14 @@ main{padding-top:8px}
   padding:7px 15px; border-radius:999px; background:var(--card);
   border:1px solid var(--border); color:var(--muted); transition:.2s;
 }
-.chip:hover{border-color:var(--emerald); color:var(--emerald)}
-.chip.is-on{background:var(--mint); border-color:var(--mint); color:var(--emerald-deep)}
+.chip:hover{border-color:var(--indigo); color:var(--indigo)}
+.chip.is-on{background:var(--tint); border-color:var(--tint); color:var(--indigo-deep)}
 .search input{
   width:100%; font:inherit; font-size:16px; color:var(--text);
   background:var(--bg); border:1px solid var(--border);
   border-radius:14px; padding:12px 14px;
 }
-.search input:focus{outline:2px solid var(--emerald); outline-offset:2px; border-color:var(--emerald)}
+.search input:focus{outline:2px solid var(--indigo); outline-offset:2px; border-color:var(--indigo)}
 .count{color:var(--muted); font-size:14px; margin:0 0 16px}
 .count b{color:var(--text)}
 .empty{
@@ -89,7 +89,7 @@ main{padding-top:8px}
 /* `code.` not `.pc-code`: the generic `.post code` rule above is (0,1,1) and
    would otherwise win, dressing the card's label as inline code. */
 code.pc-code{
-  display:inline-block; background:var(--mint); border:0; color:var(--emerald-deep);
+  display:inline-block; background:var(--tint); border:0; color:var(--indigo-deep);
   font-family:inherit; font-weight:700; font-size:15px;
   padding:4px 12px; border-radius:999px; direction:ltr; unicode-bidi:plaintext;
 }
@@ -102,9 +102,9 @@ code.pc-code{
   transition:background .2s,color .2s;
 }
 .pc-copy:hover{background:var(--ink); color:var(--on-dark)}
-.pc-copy.is-done{background:var(--mint); border-color:var(--emerald); color:var(--emerald-deep)}
+.pc-copy.is-done{background:var(--tint); border-color:var(--indigo); color:var(--indigo-deep)}
 .pc-open{
-  font-size:14px; font-weight:600; color:var(--emerald);
+  font-size:14px; font-weight:600; color:var(--indigo);
   text-decoration:none; padding:9px 4px;
 }
 .pc-open:hover{text-decoration:underline}
@@ -115,7 +115,7 @@ code.pc-code{
 .post h2{font-family:var(--display); font-weight:700; font-size:clamp(22px,3.2vw,29px); line-height:1.4; margin:44px 0 12px}
 .post ul, .post ol{max-width:66ch; padding-inline-start:24px; margin:0 0 18px}
 .post li{margin:7px 0}
-.post li::marker{color:var(--emerald); font-weight:700}
+.post li::marker{color:var(--indigo); font-weight:700}
 
 /* One technique per card. The numeral is the card's device — an ink disc
    with an on-dark numeral, like the homepage steps. */
@@ -132,7 +132,7 @@ code.pc-code{
 .tech-tip{border-top:1px solid var(--border); padding-top:12px; color:var(--muted); font-size:15px}
 .post blockquote{
   margin:14px 0; padding:10px 18px; background:var(--bg);
-  border-inline-start:3px solid var(--emerald); border-radius:10px;
+  border-inline-start:3px solid var(--indigo); border-radius:10px;
 }
 .post blockquote p{margin:6px 0}
 
@@ -152,9 +152,9 @@ ol.timeline li{margin:0 0 10px; padding:12px 16px; background:var(--card); borde
    flush against its edge. */
 .post h2{scroll-margin-top:104px}
 
-/* «الخلاصة»: the answer, first. The mint tint is the one the kicker uses. */
-.tldr{margin:6px 0 24px; padding:18px 22px; background:var(--mint); border-radius:16px; border-inline-start:4px solid var(--emerald); max-width:66ch}
-.tldr-title{margin:0 0 6px; font-weight:700; font-size:15px; color:var(--emerald-deep)}
+/* «الخلاصة»: the answer, first. The lilac tint is the one the kicker uses. */
+.tldr{margin:6px 0 24px; padding:18px 22px; background:var(--tint); border-radius:16px; border-inline-start:4px solid var(--indigo); max-width:66ch}
+.tldr-title{margin:0 0 6px; font-weight:700; font-size:15px; color:var(--indigo-deep)}
 .tldr p:last-child{margin:0}
 
 .toc{margin:0 0 30px; padding:18px 22px; background:var(--card); border:1px solid var(--border); border-radius:16px}
@@ -162,7 +162,7 @@ ol.timeline li{margin:0 0 10px; padding:12px 16px; background:var(--card); borde
 .toc ol{max-width:none; margin:0; padding-inline-start:24px}
 .toc li{margin:5px 0}
 .toc a{color:var(--text); text-decoration:none}
-.toc a:hover{color:var(--emerald); text-decoration:underline}
+.toc a:hover{color:var(--indigo); text-decoration:underline}
 @media (min-width:720px){.toc ol{columns:2; column-gap:36px}}
 
 .faq-block h3{font-size:18px; line-height:1.55; margin:24px 0 6px}
@@ -184,7 +184,7 @@ ul.refs li{margin:9px 0}
 /* Real screenshots and clips of the app (DESIGN.md: 16px frames, one very soft shadow). Clips are never autoplayed. */
 .shots{display:flex; gap:16px; justify-content:center; margin:26px 0 10px; padding:2px 4px 14px}
 .shots figure{margin:0; flex:0 1 232px; min-width:0}
-.shots img, .shots video{display:block; width:100%; height:auto; border-radius:16px; border:1px solid var(--border); background:var(--card); box-shadow:0 10px 24px -12px rgba(12,59,46,.18)}
+.shots img, .shots video{display:block; width:100%; height:auto; border-radius:16px; border:1px solid var(--border); background:var(--card); box-shadow:0 10px 24px -12px rgba(30,27,94,.18)}
 .shots figcaption{margin:12px 4px 0; color:var(--muted); font-size:14px; line-height:1.65; text-align:center}
 .shots.one figure{flex-basis:260px}
 .shot-cta{text-align:center; margin:6px 0 28px}

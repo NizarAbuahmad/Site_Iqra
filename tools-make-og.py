@@ -16,8 +16,8 @@ import arabic_reshaper
 from bidi.algorithm import get_display
 
 W, H = 1200, 630
-# Ink and saffron (DESIGN.md): ink ground, on-dark text, on-dark muted line.
-INK, ON_DARK, MUTED = (12, 59, 46), (227, 239, 232), (169, 197, 184)
+# Indigo and coral (DESIGN.md): ink ground, on-dark text, on-dark muted line.
+INK, ON_DARK, MUTED = (30, 27, 94), (238, 236, 255), (182, 177, 255)
 OUT = "img/og.jpg"
 SHOT = "img/tools.jpg"
 FONT = r"C:\Windows\Fonts\segoeuib.ttf"
@@ -46,7 +46,7 @@ def rounded(img, r):
 
 base = Image.new("RGB", (W, H), INK)
 glow = Image.new("RGB", (W, H), INK)
-ImageDraw.Draw(glow).ellipse([-120, 60, 640, 700], fill=(21, 82, 64))
+ImageDraw.Draw(glow).ellipse([-120, 60, 640, 700], fill=(44, 40, 120))
 base = Image.blend(base, glow.filter(ImageFilter.GaussianBlur(110)), 0.85)
 
 # Phone screenshot on the left, with a soft shadow.
@@ -83,7 +83,7 @@ def line(text, font, fill, y):
 f_eye = ImageFont.truetype(FONT, 25)
 eye = ar(EYEBROW)
 ew = d.textlength(eye, font=f_eye)
-d.rounded_rectangle([RIGHT - ew - 30, 112, RIGHT, 167], 27, fill=(31, 84, 67))
+d.rounded_rectangle([RIGHT - ew - 30, 112, RIGHT, 167], 27, fill=(53, 49, 138))
 d.text((RIGHT - ew - 15, 122), eye, font=f_eye, fill=ON_DARK)
 
 # Both headline lines share one size so they read as one sentence.
