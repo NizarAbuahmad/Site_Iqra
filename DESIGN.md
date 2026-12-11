@@ -1,34 +1,34 @@
 ---
 # gstack: design-md-format=spec
 name: iqrra.com
-description: An evidence-first Arabic marketing site for a teacher-facing AI tool — real product screenshots over illustration, "Ink and saffron" (حبر وزعفران): deep ink-green surfaces, one saffron call to action, emerald links, warm paper.
+description: An evidence-first Arabic marketing site for a teacher-facing AI tool — real product screenshots over illustration, "Indigo and coral" (نيلي ومرجاني): deep ink-indigo surfaces, one coral call to action, indigo links, warm paper.
 colors:
-  primary: "#F2A93B"            # saffron — the ONE warm accent; fills the primary call to action only
-  on-primary: "#0C3B2E"         # ink text on saffron; 6.26:1 (5.31:1 on the hover fill)
-  primary-deep: "#E39A2B"       # hover fill for the primary button
-  ink: "#0C3B2E"                # dark surfaces (closing panel, step discs), secondary-button border and text; 12.50:1 on white
-  emerald: "#1B6B50"            # links, active nav, focus rings, progress; 6.43:1 on white, 5.81:1 on paper, white-on-fill 6.43:1
-  emerald-deep: "#14513A"       # hover/deep emerald, chip and banner text; 7.74:1 on the mint tint
+  primary: "#FF7A59"            # coral — the ONE warm accent; fills the primary call to action only
+  on-primary: "#1E1B5E"         # ink text on coral; 5.96:1 (4.99:1 on the hover fill)
+  primary-deep: "#F2684A"       # hover fill for the primary button
+  ink: "#1E1B5E"                # dark surfaces (closing panel, step discs), secondary-button border and text; 15.29:1 on white
+  indigo: "#5248C8"             # links, active nav, focus rings, progress; 6.73:1 on white, 6.35:1 on paper, white-on-fill 6.73:1
+  indigo-deep: "#2C2878"        # hover/deep indigo, chip and banner text; 9.95:1 on the lilac tint
   surface: "#ffffff"            # card
-  background: "#F7F3EA"         # paper
-  border: "#E6DFCE"
-  text: "#14211C"               # 15.00:1 on paper, 16.61:1 on white
-  text-muted: "#55645E"         # 5.63:1 on paper, 6.23:1 on white
-  chip-tint: "#DDEFE5"          # mint: chips, the success banner; emerald-deep on it 7.74:1
-  chip-text: "#14513A"
+  background: "#FAF8F5"         # paper
+  border: "#E6E2EE"
+  text: "#1A1840"               # 15.87:1 on paper, 16.82:1 on white
+  text-muted: "#55546F"         # 6.87:1 on paper, 7.28:1 on white, 5.80:1 on the lilac tint
+  chip-tint: "#E6E3FA"          # lilac: chips, the success banner; indigo-deep on it 9.95:1
+  chip-text: "#2C2878"
   sky-tint: "#DCE8F2"           # subject/category tints, each paired with its own text colour
   sky-text: "#173F63"           # 8.75:1
   clay-tint: "#F6E1D8"
   clay-text: "#7A3418"          # 7.15:1
-  lilac-tint: "#E7E1F2"
-  lilac-text: "#3C2F72"         # 8.93:1
-  saffron-tint: "#FCEBCB"
-  saffron-text: "#6B4506"       # 7.21:1
-  on-dark: "#E3EFE8"            # text on ink; 10.58:1
-  on-dark-muted: "#A9C5B8"      # secondary text on ink; 6.76:1
-  on-dark-line: "#2F5A4B"       # border of the ghost button on ink
+  coral-tint: "#FFE6DF"
+  coral-text: "#7A2410"         # 8.45:1
+  teal-tint: "#D6F0EC"          # the optional second accent (info chips), sparing
+  teal-text: "#0B4F4A"          # 7.86:1; the teal accent itself, #0B6F68, is 6.02:1 on white
+  on-dark: "#EEECFF"            # text on ink; 13.16:1
+  on-dark-muted: "#B6B1FF"      # secondary text on ink; 7.81:1
+  on-dark-line: "#3D3A85"       # border of the ghost button on ink
   brand: "#00A99D"              # logo teal — the logo artwork and the favicon only, never text or a button
-  success-line: "#B5D8C6"       # success banner border
+  success-line: "#C9C4F0"       # success banner border
   error: "#B4232A"
   error-bg: "#FDECEC"           # error banner fill
   error-line: "#F3C4C6"         # error banner border
@@ -166,31 +166,31 @@ components:
 
 **Mode per surface:** Persuade (this site) — evidence-led, not hype-led. The in-app product (separate repo, shared color system) is Operate mode.
 
-**Reference sites:** None — no live research was run this session (built-in knowledge only, by user choice). This file documented the system as it existed in `index.html` until 2026-12-10, when the user approved a new one, "Ink and saffron" (see the Decisions Log).
+**Reference sites:** None — no live research was run this session (built-in knowledge only, by user choice). This file documented the system as it existed in `index.html` until 2026-12-10, when the user approved a new one, "Ink and saffron", replaced on 2026-12-11 by "Indigo and coral" (see the Decisions Log).
 
 **Key characteristics (what a visitor notices in five seconds):**
 - Real phone screenshots of the actual app, not illustration or stock photography
-- One confident ink-green and warm-paper system with a single saffron button per region, no gradients competing for attention
+- One confident ink-indigo and warm-paper system with a single coral button per region, no gradients competing for attention
 - Feature cards are plain cards beside a real screenshot; the only numbers on the page are the three "how it works" steps
 - Copy states outcomes plainly ("lesson prep in minutes, not hours") — no "unlock the power of..." filler
 - RTL Arabic throughout: IBM Plex Sans Arabic for reading at 1.75 line-height, Amiri for the hero and section titles at 1.4
 
 ## Colors
 
-**Strategy:** Restrained — ink-green carries the dark surfaces and the secondary buttons, emerald carries every link and focus state, warm paper is the ground, and saffron is the single warm accent, spent only on the primary call to action.
+**Strategy:** Restrained — ink indigo carries the dark surfaces and the secondary buttons, indigo carries every link and focus state, warm paper is the ground, and coral is the single warm accent, spent only on the primary call to action.
 
 **Light or dark:** Light only, deliberately. The use scene is a teacher skimming this page on a phone in daylight to decide whether to try the app — not a low-light "dev tool" context. The in-app product (different mode, different scene) has its own light/dark handling; this marketing site does not need to match it.
 
 Named rules:
-- `primary` (saffron `#F2A93B`) fills the primary call to action and nothing else: text on it is `ink` (`#0C3B2E`, 6.26:1; 5.31:1 on the hover fill `#E39A2B`). One saffron button per viewport region (the header, the hero row, the closing panel are separate regions). It is never text, a border, a link, a divider or a decorative wash.
-- `ink` (`#0C3B2E`) is the dark surface (closing panel, step discs, blog-card number band, walkthrough frame, the question assistant's launcher and user bubble) and the secondary button: white or transparent fill, 1.5px `ink` border, `ink` text (12.50:1 on white).
-- `emerald` (`#1B6B50`) carries links, the active nav and tab, focus rings, list markers and progress: 6.43:1 on white, 5.81:1 on paper, and white on an emerald fill is 6.43:1. `emerald-deep` (`#14513A`) is its hover and the text on `chip-tint` (7.74:1).
-- `background` is paper (`#F7F3EA`), `surface` white, `border` `#E6DFCE`. Primary copy is `text` (`#14211C`, 15.00:1 on paper); `text-muted` (`#55645E`, 5.63:1 on paper, 5.21:1 on the mint tint) is for secondary copy only, never gray-on-gray for primary copy.
-- The tints are chips and banners, each with its own text colour: mint `#DDEFE5` / `#14513A`, sky `#DCE8F2` / `#173F63` (8.75:1), clay `#F6E1D8` / `#7A3418` (7.15:1), lilac `#E7E1F2` / `#3C2F72` (8.93:1), saffron tint `#FCEBCB` / `#6B4506` (7.21:1). Only mint is used on the site today; the others are reserved for subject/category labels and must be used as these pairs.
-- Dark surfaces use `ink` as a solid fill, not navy and not a lightness-inverted version of the light palette — a deliberate dark card sitting inside an otherwise light page. On it the only text colours are `on-dark` (`#E3EFE8`, 10.58:1, headings and button text) and `on-dark-muted` (`#A9C5B8`, 6.76:1, the supporting line); `on-dark-line` (`#2F5A4B`) is the ghost button's border there (a line, not the only cue: the label is 10.58:1).
-- `brand` (`#00A99D`, the literal logo hue) is the logo artwork and the favicon only (the logo SVG files are intentionally not recoloured). It is not used for text, buttons, rules or washes; it fails WCAG AA as text (2.93:1). The old aqua `#34D6C6` accent is retired: its roles went to saffron (the video play button, the walkthrough tap prompt) or `on-dark` / `emerald` (numerals on ink, the closing-panel marks, focus ring on ink).
-- Form results are banners: success is `chip-tint` with `success-line` and `emerald-deep` text; errors use `error-bg`, `error-line` and `error-text` (7.12:1). `warning-*` was used once, for the retired `/download` step that told people to remove an old install, and is kept as a token, not decoration.
-- Non-text contrast, known: a saffron button against paper is 1.80:1, below the 3:1 WCAG 1.4.11 asks of a component boundary. The button is identified by its 6.26:1 label, not its edge; do not add a drop shadow to compensate.
+- `primary` (coral `#FF7A59`) fills the primary call to action and nothing else: text on it is `ink` (`#1E1B5E`, 5.96:1; 4.99:1 on the hover fill `#F2684A`). One coral button per viewport region (the header, the hero row, the closing panel are separate regions). It is never text, a border, a link, a divider or a decorative wash.
+- `ink` (`#1E1B5E`) is the dark surface (closing panel, step discs, blog-card number band, walkthrough frame, the question assistant's launcher and user bubble) and the secondary button: white or transparent fill, 1.5px `ink` border, `ink` text (15.29:1 on white).
+- `indigo` (`#5248C8`) carries links, the active nav and tab, focus rings, list markers and progress: 6.73:1 on white, 6.35:1 on paper, and white on an indigo fill is 6.73:1 (5.36:1 on the lilac tint). `indigo-deep` (`#2C2878`) is its hover and the text on `chip-tint` (9.95:1). Indigo is not for text on `ink` (2.27:1): use `on-dark` there.
+- `background` is paper (`#FAF8F5`), `surface` white, `border` `#E6E2EE`. Primary copy is `text` (`#1A1840`, 15.87:1 on paper); `text-muted` (`#55546F`, 6.87:1 on paper, 5.80:1 on the lilac tint) is for secondary copy only, never gray-on-gray for primary copy.
+- The tints are chips and banners, each with its own text colour: lilac `#E6E3FA` / `#2C2878` (9.95:1), sky `#DCE8F2` / `#173F63` (8.75:1), clay `#F6E1D8` / `#7A3418` (7.15:1), coral tint `#FFE6DF` / `#7A2410` (8.45:1), teal tint `#D6F0EC` / `#0B4F4A` (7.86:1). Only lilac is used on the site today; the others are reserved for subject/category labels and info chips and must be used as these pairs. The teal accent (`#0B6F68`, 6.02:1 on white) is optional, for a second "info" signal only, and never competes with coral.
+- Dark surfaces use `ink` as a solid fill, not navy and not a lightness-inverted version of the light palette — a deliberate dark card sitting inside an otherwise light page. On it the only text colours are `on-dark` (`#EEECFF`, 13.16:1, headings and button text) and `on-dark-muted` (`#B6B1FF`, 7.81:1, the supporting line); `on-dark-line` (`#3D3A85`) is the ghost button's border there (a line, not the only cue: the label is 13.16:1).
+- `brand` (`#00A99D`, the literal logo hue) is the logo artwork and the favicon only (the logo SVG files are intentionally not recoloured). It is not used for text, buttons, rules or washes; it fails WCAG AA as text (2.93:1 on white). The old aqua `#34D6C6` accent is retired: its roles went to coral (the video play button, the walkthrough tap prompt) or `on-dark` / `indigo` (numerals on ink, the closing-panel marks, focus ring on ink).
+- Form results are banners: success is `chip-tint` with `success-line` and `indigo-deep` text; errors use `error-bg`, `error-line` and `error-text` (7.12:1). `warning-*` was used once, for the retired `/download` step that told people to remove an old install, and is kept as a token, not decoration.
+- Non-text contrast, known: a coral button against paper is 2.42:1 (2.57:1 on white), below the 3:1 WCAG 1.4.11 asks of a component boundary. The button is identified by its 5.96:1 label, not its edge; do not add a drop shadow to compensate.
 
 ## Typography
 
@@ -210,7 +210,7 @@ Mobile: the three-screenshot hero row becomes a horizontal snap-scroll strip rat
 
 ## Elevation & Depth
 
-Flat. Depth comes from the 1px `border` (`#E6DFCE`) on white cards against the paper ground, not from shadow. The one exception is a very soft offset shadow under phone screenshots and the blog's app stills: `0 10px 24px -12px rgba(12,59,46,.18)` (ink-tinted, negative spread, never a zero-offset glow). Cards, the hero video, panels, the mobile menu and the question assistant's launcher carry no heavy shadow; the assistant's panel keeps the same soft one because it floats over the page.
+Flat. Depth comes from the 1px `border` (`#E6E2EE`) on white cards against the paper ground, not from shadow. The one exception is a very soft offset shadow under phone screenshots and the blog's app stills: `0 10px 24px -12px rgba(30,27,94,.18)` (ink-tinted, negative spread, never a zero-offset glow). Cards, the hero video, panels, the mobile menu and the question assistant's launcher carry no heavy shadow; the assistant's panel keeps the same soft one because it floats over the page.
 
 ## Shapes
 
@@ -226,24 +226,24 @@ Nested elements keep inner radius smaller than outer (e.g. a 16px card never con
 
 ## Components
 
-- **button-primary**: solid saffron fill, `ink` text, 14px radius. Hover darkens to `#E39A2B` (never a gradient). Focus-visible gets a 3px emerald outline offset 3px (on the ink panel the ring is `on-dark`). One per viewport region.
-- **button-secondary** (ghost): white or transparent fill, 1.5px `ink` border, `ink` text, 14px radius; hover only changes border/text colour to `emerald` — no background shift (the blog prompt-card copy button is the one that fills `ink` on hover). On the ink panel it is transparent with an `on-dark-line` border and `on-dark` text.
-- **chip** (`.eyebrow`, `.beta`): mint tint background, `emerald-deep` text, full radius. Functional labels (audience targeting, trial status), not decoration — see Do's and Don'ts on the kicker pattern.
+- **button-primary**: solid coral fill, `ink` text, 14px radius. Hover darkens to `#F2684A` (never a gradient). Focus-visible gets a 3px indigo outline offset 3px (on the ink panel the ring is `on-dark`). One per viewport region.
+- **button-secondary** (ghost): white or transparent fill, 1.5px `ink` border, `ink` text, 14px radius; hover only changes border/text colour to `indigo` — no background shift (the blog prompt-card copy button is the one that fills `ink` on hover). On the ink panel it is transparent with an `on-dark-line` border and `on-dark` text.
+- **chip** (`.eyebrow`, `.beta`): lilac tint background, `indigo-deep` text, full radius. Functional labels (audience targeting, trial status), not decoration — see Do's and Don'ts on the kicker pattern.
 - **card** (`.feat`, `.faq-item`, `.ask`, `.step`): white surface, 1px `border`, no shadow, 16px radius. Never nested inside another card.
-- **panel-dark** (`.closing`): `ink` fill, `on-dark` text, 16px radius; its call to action is the same saffron primary button as everywhere else (saffron on ink is 6.26:1 as a boundary).
+- **panel-dark** (`.closing`): `ink` fill, `on-dark` text, 16px radius; its call to action is the same coral primary button as everywhere else (coral on ink is 5.96:1 as a boundary).
 - **subject tile, held** (`ul.cards .soon` on `/manhaj`): the same 16px-radius tile as a published subject but with no white fill and a muted name, a non-link `div` that says «نتاجات التعلّم قريبًا». It marks a subject the app has whose learning outcomes are not published yet; it never gets a URL, a sitemap entry or a link.
 - **banner-success / banner-error** (`.say.ok`, `.say.bad`): the result of a form submit, 14px radius, colours per Colors above.
-- **input**: paper background (not white), `border`, 14px radius, 12–16px padding; focus gets the same 3px emerald outline as buttons.
-- **nav-link**: muted, hovers to `emerald`; current section is not otherwise marked (single-page site, no active-route state needed).
-- **question assistant** (`.iqchat-*`, `ask.js` / `ask.css`; every class is prefixed `iqchat-` because the page already uses `.ask` for the suggestion card): a round 56px launcher in `ink` with an `on-dark` hand-built bubble icon (not saffron: the page already has its saffron button), bottom-left of the viewport (`inset-inline-end` on this RTL page); it opens a `card` panel (16px radius, 360px wide on desktop, a full-width bottom sheet at 640px and below) with a white bot bubble (1px border, 16px radius), an `ink` user bubble with white text, `chip` starter questions, the `input` and `button-primary` (saffron) styles for the form, and the `banner-error` colours for a notice. Every standalone tap target (chips, links, buttons) is at least 44px; the one exception is a link inside the running text of an answer (`.iqchat-link`, about 27px tall), which is an inline text link. Focus rings follow the usual 3px emerald outline, offset 3px, with documented exceptions: the notice link's ring is `error-text` (`#9B1C22`) because it sits on the red notice, and in the compact layout the close button's ring uses offset 0 and the chips' a 2px offset, so the rings stay inside the panel (`overflow: hidden`). Short screens (up to 520px high, and phone sheets up to 600px high) tighten the layout: the chips become one scrolling row and the log gives space first, so the title, the input and the AI/privacy line under it stay visible; the line is never clipped. Where the panel covers the site header (measured at 1280px wide with the 85px header; the header's own wrap at about 720-1000px is not accounted for): on a desktop-width window (over 640px) the 360px card covers the header's left-hand buttons, before the first question, at window heights of about 521-559px and again below about 429px (and the header band at 521-580px and below about 450px); it clears them at 429-520px, where the compact layout applies, and from 560px (buttons) / 581px (band) upward; once a conversation has filled the card it covers the buttons at every height below about 641px and the band below about 661px, the compact range included; the phone sheet (640px wide or less) stays under the 70px header at 353px of height and above, and covers it at 352px and below, because under that the privacy line would not fit otherwise. The panel must set `padding: 0`, because the page's global `section{padding:64px 0}` would otherwise apply to it. A link inside an answer (only to https://iqrra.com, https://www.iqrra.com and https://app.iqrra.com, built from the reply's text by `linkify` in `ask.js`) is `.iqchat-link`: emerald, underlined, with the usual 3px ring at offset 3px, opening in a new tab. The open animation is 200ms (a fade and an 8px rise) and is off under `prefers-reduced-motion`; the launcher also fades its colour on hover over 150ms, off under the same setting. It is hidden when printing.
+- **input**: paper background (not white), `border`, 14px radius, 12–16px padding; focus gets the same 3px indigo outline as buttons.
+- **nav-link**: muted, hovers to `indigo`; current section is not otherwise marked (single-page site, no active-route state needed).
+- **question assistant** (`.iqchat-*`, `ask.js` / `ask.css`; every class is prefixed `iqchat-` because the page already uses `.ask` for the suggestion card): a round 56px launcher in `ink` with an `on-dark` hand-built bubble icon (not coral: the page already has its coral button), bottom-left of the viewport (`inset-inline-end` on this RTL page); it opens a `card` panel (16px radius, 360px wide on desktop, a full-width bottom sheet at 640px and below) with a white bot bubble (1px border, 16px radius), an `ink` user bubble with white text, `chip` starter questions, the `input` and `button-primary` (coral) styles for the form, and the `banner-error` colours for a notice. Every standalone tap target (chips, links, buttons) is at least 44px; the one exception is a link inside the running text of an answer (`.iqchat-link`, about 27px tall), which is an inline text link. Focus rings follow the usual 3px indigo outline, offset 3px, with documented exceptions: the notice link's ring is `error-text` (`#9B1C22`) because it sits on the red notice, and in the compact layout the close button's ring uses offset 0 and the chips' a 2px offset, so the rings stay inside the panel (`overflow: hidden`). Short screens (up to 520px high, and phone sheets up to 600px high) tighten the layout: the chips become one scrolling row and the log gives space first, so the title, the input and the AI/privacy line under it stay visible; the line is never clipped. Where the panel covers the site header (measured at 1280px wide with the 85px header; the header's own wrap at about 720-1000px is not accounted for): on a desktop-width window (over 640px) the 360px card covers the header's left-hand buttons, before the first question, at window heights of about 521-559px and again below about 429px (and the header band at 521-580px and below about 450px); it clears them at 429-520px, where the compact layout applies, and from 560px (buttons) / 581px (band) upward; once a conversation has filled the card it covers the buttons at every height below about 641px and the band below about 661px, the compact range included; the phone sheet (640px wide or less) stays under the 70px header at 353px of height and above, and covers it at 352px and below, because under that the privacy line would not fit otherwise. The panel must set `padding: 0`, because the page's global `section{padding:64px 0}` would otherwise apply to it. A link inside an answer (only to https://iqrra.com, https://www.iqrra.com and https://app.iqrra.com, built from the reply's text by `linkify` in `ask.js`) is `.iqchat-link`: indigo, underlined, with the usual 3px ring at offset 3px, opening in a new tab. The open animation is 200ms (a fade and an 8px rise) and is off under `prefers-reduced-motion`; the launcher also fades its colour on hover over 150ms, off under the same setting. It is hidden when printing.
 
 ## Do's and Don'ts
 
-- Do: keep every new button on the two button styles (saffron primary, ink-bordered secondary) and every new link on `emerald` — do not introduce a second "brand" colour for buttons. Saffron is for the primary call to action only: no saffron text, borders, badges or backgrounds, and at most one saffron button per viewport region.
+- Do: keep every new button on the two button styles (coral primary, ink-bordered secondary) and every new link on `indigo` — do not introduce a second "brand" colour for buttons. Coral is for the primary call to action only: no coral text, borders, badges or backgrounds, and at most one coral button per viewport region.
 - Do: use real product screenshots for anything claiming "this is what the app does" — never a mockup, illustration, or stock photo standing in for the product.
 - Do: keep body line-height ≥1.7 for Arabic paragraphs; do not tighten it to match a Latin-typography instinct.
 - Do: give each major section its own device (screenshot, counter-badge) rather than repeating the same icon-in-circle card shape site-wide.
-- Don't: add a gradient CTA button, a purple/violet accent, or a second unrelated brand hue. Do not use the logo teal `#00A99D` or the retired aqua `#34D6C6` for anything that carries text or a button.
+- Don't: add a gradient CTA button or a brand hue beyond ink indigo, indigo, coral and (sparingly) the teal accent. Do not use the logo teal `#00A99D` or the retired aqua `#34D6C6` for anything that carries text or a button.
 - Don't: add emoji as icons or bullet points anywhere on this page — every icon on the page today is either a real screenshot or a hand-built SVG mark (the header logo), and that's the standard to hold.
 - Don't: let a stock illustrated "character" template (the kind every AI-tool landing page reaches for) replace the screenshot-led hero — if a custom illustration is added, it must be commissioned/drawn in this palette, restrained in size, and never the load-bearing hero visual.
 - Don't: stack a new kicker pill above every heading by default — `.eyebrow` above `h1` is already present and accepted (it states real audience targeting), but it shouldn't propagate to `h2`s without a reason.
@@ -280,3 +280,4 @@ Nested elements keep inner radius smaller than outer (e.g. a 16px card never con
 | 2026-10-27 | The Android app is on Google Play: every Android link goes straight to the store listing. Header button «حمّل تطبيق أندرويد» (phones: «التطبيق») on every page, the hero's text link «تطبيق أندرويد متوفر الآن على Google Play ←», the FAQ, the blog closings, and the `#android` card, which swaps the email form for one primary «حمّل التطبيق من Google Play» button and an iPhone line pointing to the browser version. `/download` and `/app.apk` redirect (temporary) to the listing; `download.html`, `curriculum.jpg` and `plan-edit.jpg` are deleted | The app passed closed testing and is public. The card keeps the `#android` id because older posts and shares link to it. The store link is a plain on-brand button, not Google's badge artwork, so it matches the page's one-button-style rule and carries no third-party image. The early-access form goes because its job (invites, launch notice) is done; `api/waitlist.mjs` and the collected contacts stay for the app's admin mailer |
 | 2026-10-28 | Phones (≤640px, not iPhone/iPad) get a solid «حمّل التطبيق» button first in the hero row, linking to Google Play; «ابدأ الآن» becomes the outlined second button there and «تصفَّح المناهج» leaves the row (it stays in the menu). iPhones (an inline script adds `.ios` before paint) and desktop keep the old pair | On a phone the only app links were inside the menu and a text line ~1,240px down, so an Android teacher had no visible way to get the app. The header still shows «ابدأ الآن», so the web trial keeps a solid button on screen; one solid button per row still holds in the hero. The app is Android-only, so an iPhone must never be offered it |
 | 2026-12-10 | The user approved a new visual system, "Ink and saffron" (حبر وزعفران), replacing teal-and-navy: ink `#0C3B2E` dark surfaces and secondary buttons, saffron `#F2A93B` for the primary call to action only, emerald `#1B6B50` links and focus, paper `#F7F3EA`; 16px cards, 14px buttons and inputs, no heavy shadows; Amiri 700 for the hero and large titles, IBM Plex Sans Arabic elsewhere. The logo is intentionally unchanged (logo SVGs, favicon and the existing `img/` share cards keep the old teal and navy until redrawn) | Brand direction approved by the user in chat; DESIGN.md updated in the same change. Supersedes the 2026-10-04 palette decision, the 2026-09-28 open display-font decision (Amiri adopted, already used by `editorial.html`) and the aqua accent. Contrast pairs for every new text/background pair are recorded under Colors |
+| 2026-12-11 | The user approved a second palette, "Indigo and coral" (نيلي ومرجاني), replacing "Ink and saffron": ink indigo `#1E1B5E` (dark surfaces, secondary buttons, headings), coral `#FF7A59` for the primary call to action only (ink text on it, 5.96:1; hover `#F2684A`, 4.99:1), indigo `#5248C8` links and focus, paper `#FAF8F5`, border `#E6E2EE`, text `#1A1840`, muted `#55546F`, lilac tint `#E6E3FA` / `#2C2878`, on-dark `#EEECFF` / `#B6B1FF`. A teal accent (`#0B6F68`, tint `#D6F0EC` / `#0B4F4A`) is allowed sparingly for info chips. Shape, type, layout and copy are unchanged. CSS variables renamed `--emerald`→`--indigo`, `--saffron`→`--coral`, `--mint`→`--tint`. The logo is still unchanged. Share cards (`img/og.jpg`, `img/og/*.jpg`) regenerated; `img/tools.jpg`, `img/login.jpg`, `img/hero-*.jpg`, the hero videos and `img/video-poster.jpg` are screenshots of the old app UI and wait for a refresh | Brand direction approved by the user in chat; this file updated in the same change. Supersedes the 2026-12-10 palette. Every text/background pair on the five checked page types (home, blog post, curriculum page, privacy, academy lesson) was computed in the browser at >=4.5:1 (>=3:1 large text); the pairs are recorded under Colors |

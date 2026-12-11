@@ -143,7 +143,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}${opts.image || '/img/og.jpg'}">
-<meta name="theme-color" content="#0C3B2E">
+<meta name="theme-color" content="#1E1B5E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">

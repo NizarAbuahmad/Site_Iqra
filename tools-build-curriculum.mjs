@@ -141,7 +141,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:image" content="${SITE}/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0C3B2E">
+<meta name="theme-color" content="#1E1B5E">
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
 </script>

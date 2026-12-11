@@ -3,14 +3,14 @@
    every one of them. A second request is the cheaper trade at that count. */
 
 :root{
-  /* Ink and saffron: the same tokens as the homepage's :root (see DESIGN.md
-     for the contrast pairs). Saffron fills the primary call to action only. */
-  --ink:#0C3B2E; --saffron:#F2A93B; --saffron-deep:#E39A2B;
-  --emerald:#1B6B50; --emerald-deep:#14513A;
-  --bg:#F7F3EA; --card:#fff; --border:#E6DFCE;
-  --text:#14211C; --muted:#55645E;
-  --mint:#DDEFE5;
-  --on-dark:#E3EFE8; --on-dark-muted:#A9C5B8; --on-dark-line:#2F5A4B;
+  /* Indigo and coral: the same tokens as the homepage's :root (see DESIGN.md
+     for the contrast pairs). Coral fills the primary call to action only. */
+  --ink:#1E1B5E; --coral:#FF7A59; --coral-deep:#F2684A;
+  --indigo:#5248C8; --indigo-deep:#2C2878;
+  --bg:#FAF8F5; --card:#fff; --border:#E6E2EE;
+  --text:#1A1840; --muted:#55546F;
+  --tint:#E6E3FA;
+  --on-dark:#EEECFF; --on-dark-muted:#B6B1FF; --on-dark-line:#3D3A85;
   --display:"Amiri","IBM Plex Sans Arabic",serif;
 }
 *{box-sizing:border-box}
@@ -21,19 +21,19 @@ body{
 }
 .wrap{max-width:1040px; margin:0 auto; padding:0 24px}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--emerald); outline-offset:3px; border-radius:3px}
+:focus-visible{outline:2px solid var(--indigo); outline-offset:3px; border-radius:3px}
 
 /* header — same furniture as the homepage, minus the section nav, which would
    point at anchors these pages do not have. */
-header{padding:20px 0; background:rgba(247,243,234,.92); backdrop-filter:blur(8px);
+header{padding:20px 0; background:rgba(250,248,245,.92); backdrop-filter:blur(8px);
        position:sticky; top:0; z-index:10; border-bottom:1px solid var(--border)}
 header .wrap{display:flex; align-items:center; gap:16px; flex-wrap:wrap}
 .brand{display:flex; align-items:center; gap:9px; font-weight:700; font-size:21px; text-decoration:none}
 .head-cta{margin-inline-start:auto; display:flex; gap:10px; flex-wrap:wrap}
 .btn-sm{display:inline-block; padding:8px 14px; border-radius:14px; font-size:14px;
         font-weight:600; text-decoration:none; border:1.5px solid var(--ink); background:var(--card); color:var(--ink)}
-.btn-sm-primary{background:var(--saffron); border-color:var(--saffron); color:var(--ink)}
-.btn-sm-primary:hover{background:var(--saffron-deep); border-color:var(--saffron-deep)}
+.btn-sm-primary{background:var(--coral); border-color:var(--coral); color:var(--ink)}
+.btn-sm-primary:hover{background:var(--coral-deep); border-color:var(--coral-deep)}
 /* Phones get the short Android label; the full one wrapped the header at 360px. */
 .head-cta .sm{display:none}
 @media(max-width:640px){.head-cta .lg{display:none} .head-cta .sm{display:inline}}
@@ -47,7 +47,7 @@ header .wrap{display:flex; align-items:center; gap:16px; flex-wrap:wrap}
    it. Below ~340px it no longer fits one row (140px), which would cover a fifth
    of the screen, so it scrolls away there instead and the offset drops. */
 html{scroll-padding-top:100px}
-::selection{background:rgba(27,107,80,.22)}
+::selection{background:rgba(82,72,200,.22)}
 @media(max-width:340px){header{position:static} html{scroll-padding-top:12px}}
 
 /* breadcrumbs */
@@ -63,13 +63,13 @@ h1{font-family:var(--display); font-weight:700; font-size:clamp(30px,4.7vw,45px)
 
 .btn{display:inline-block; padding:13px 24px; border-radius:14px; font-weight:600;
      text-decoration:none; border:1.5px solid var(--ink); background:var(--card); color:var(--ink); margin-inline-end:10px}
-.btn-primary{background:var(--saffron); border-color:var(--saffron); color:var(--ink)}
-.btn-primary:hover{background:var(--saffron-deep); border-color:var(--saffron-deep)}
+.btn-primary{background:var(--coral); border-color:var(--coral); color:var(--ink)}
+.btn-primary:hover{background:var(--coral-deep); border-color:var(--coral-deep)}
 
 /* semesters and units */
 .sem{margin:0 0 10px}
 .sem > h2{font-family:var(--display); font-weight:700; font-size:clamp(22px,2.8vw,28px); line-height:1.4; margin:34px 0 4px; padding-bottom:10px;
-          border-bottom:2px solid var(--emerald); display:inline-block}
+          border-bottom:2px solid var(--indigo); display:inline-block}
 .unit{background:var(--card); border:1px solid var(--border); border-radius:16px;
       padding:20px 22px; margin:18px 0}
 .unit > h3{font-size:19px; margin:0 0 6px; color:var(--text)}
@@ -78,10 +78,10 @@ h1{font-family:var(--display); font-weight:700; font-size:clamp(30px,4.7vw,45px)
    "the third lesson" is a real way this gets read. */
 ol.lessons{margin:0; padding-inline-start:22px}
 ol.lessons > li{margin:16px 0; padding-inline-start:4px}
-ol.lessons > li::marker{color:var(--emerald); font-weight:700}
+ol.lessons > li::marker{color:var(--indigo); font-weight:700}
 .ltitle{font-weight:600; display:block}
 
-.lbl{display:block; font-size:12.5px; font-weight:600; color:var(--emerald);
+.lbl{display:block; font-size:12.5px; font-weight:600; color:var(--indigo);
      letter-spacing:.01em; margin:8px 0 2px}
 .obj ul{margin:0; padding-inline-start:20px; color:var(--muted); font-size:15px}
 .obj li{margin:2px 0}
@@ -96,7 +96,7 @@ ol.lessons > li::marker{color:var(--emerald); font-weight:700}
 ul.pills{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px}
 ul.pills a{display:inline-block; background:var(--card); border:1px solid var(--border);
            border-radius:999px; padding:7px 15px; text-decoration:none; font-size:14.5px; font-weight:500}
-ul.pills a:hover{border-color:var(--emerald)}
+ul.pills a:hover{border-color:var(--indigo)}
 
 /* Jump-nav: only rendered past 6 units (see the generator). A 40-unit page
    had no way to reach a specific unit except scrolling past every one before
@@ -110,12 +110,12 @@ ul.pills a:hover{border-color:var(--emerald)}
 .gmeta{color:var(--muted); font-size:14px; margin:0 0 14px}
 /* The way out for a reader whose subject is not published yet. */
 .missing{margin:36px 0 8px; padding:18px 20px; border:1px solid var(--border); border-radius:16px; background:var(--card); color:var(--muted); font-size:15px}
-.missing a{color:var(--emerald); font-weight:600}
+.missing a{color:var(--indigo); font-weight:600}
 ul.cards{list-style:none; margin:0; padding:0;
          display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
 ul.cards a{display:block; background:var(--card); border:1px solid var(--border);
            border-radius:16px; padding:16px 18px; text-decoration:none; height:100%}
-ul.cards a:hover{border-color:var(--emerald)}
+ul.cards a:hover{border-color:var(--indigo)}
 /* A subject whose outcomes are not published yet: same tile, no link, no white
    fill, muted name, so it reads as present but not openable. */
 ul.cards .soon{display:block; border:1px solid var(--border); border-radius:16px;
@@ -126,27 +126,27 @@ ul.cards .soon .cname{color:var(--muted)}
 
 /* Lesson pages (/manhaj/grade-10-mathematics/<lesson>). Same card as .unit;
    colours are the existing tokens, so nothing here adds to the palette. */
-.ltitle a{color:var(--emerald); text-decoration:none}
+.ltitle a{color:var(--indigo); text-decoration:none}
 .ltitle a:hover{text-decoration:underline}
 .tag{display:inline-block; margin-inline-start:10px; padding:1px 10px; border-radius:999px;
-     background:var(--mint); color:var(--emerald-deep); font-size:12.5px; font-weight:600}
+     background:var(--tint); color:var(--indigo-deep); font-size:12.5px; font-weight:600}
 
 .blk{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 22px; margin:18px 0}
 .blk > h2{font-size:clamp(20px,2.6vw,24px); margin:0 0 10px}
 ul.outcomes{margin:0; padding-inline-start:22px}
 ul.outcomes li{margin:4px 0}
 .note{margin:12px 0 0; color:var(--muted); font-size:14px}
-.note a{color:var(--emerald); font-weight:600}
+.note a{color:var(--indigo); font-weight:600}
 .prob{margin:0 0 6px; font-weight:600}
 .prob .eq{display:block; margin-top:2px}
 ol.steps{margin:8px 0 0; padding-inline-start:24px}
 ol.steps li{margin:6px 0}
-ol.steps li::marker{color:var(--emerald); font-weight:700}
+ol.steps li::marker{color:var(--indigo); font-weight:700}
 ol.qs{margin:12px 0 0; padding-inline-start:26px}
 ol.qs > li{margin:0 0 20px; padding-inline-start:4px}
-ol.qs > li::marker{color:var(--emerald); font-weight:700}
+ol.qs > li::marker{color:var(--indigo); font-weight:700}
 details{margin-top:6px}
-summary{cursor:pointer; font-weight:600; color:var(--emerald); padding:10px 0; min-height:44px}
+summary{cursor:pointer; font-weight:600; color:var(--indigo); padding:10px 0; min-height:44px}
 .ans{margin:4px 0 0; font-weight:700}
 .ans .lbl{display:inline; margin:0 0 0 8px}
 bdi.m{font-variant-numeric:lining-nums}
@@ -160,6 +160,6 @@ sup,sub{line-height:0}
 
 footer{margin-top:56px; padding:28px 24px 40px; text-align:center;
        color:var(--muted); font-size:14px; border-top:1px solid var(--border)}
-.mail{color:var(--emerald)}
+.mail{color:var(--indigo)}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
