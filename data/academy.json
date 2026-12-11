@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-11",
   "tracks": [
     {
       "id": "start",
@@ -40,7 +40,49 @@
         "أضف «جدول الحصص» من «حسابي»، فيعرض «اليوم» درس حصتك القادمة دون أن تختاره كل مرة."
       ],
       "tryPath": "/",
-      "media": null
+      "media": {
+        "video": "/academy/media/today/video.mp4",
+        "poster": "/academy/media/today/poster.jpg",
+        "duration": "PT18S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/today/step-1.webp",
+            "caption": "إن لم يكن درسك في البطاقة، اضغط «تغيير الدرس»",
+            "hotspot": {
+              "x": 17.7,
+              "y": 25.3,
+              "w": 16.1,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/today/step-2.webp",
+            "caption": "تحت «جاهزية الدرس» اضغط «تخطّي» في سطر ما لا يحتاجه الدرس",
+            "hotspot": {
+              "x": 10.8,
+              "y": 29.1,
+              "w": 8.6,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/today/step-3.webp",
+            "caption": "اضغط «أعِده» لتُرجع السطر إن احتجته",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/today/step-4.webp",
+            "caption": "في الحصة اضغط «ابدأ الحصة الآن» لتعرض الدرس على شاشة الصف",
+            "hotspot": {
+              "x": 57.8,
+              "y": 25.3,
+              "w": 21.1,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "classes",
@@ -59,7 +101,74 @@
         "إلى أن توافق، لا يظهر في حساب الطالب شيء من الشعبة: لا واجباتها ولا محادثتها، ولا امتحاناتها في «اختباراتي». أما امتحان تنشره برابط، فيحلّه كل من معه الرابط."
       ],
       "tryPath": "/classes",
-      "media": null
+      "media": {
+        "video": "/academy/media/classes/video.mp4",
+        "poster": "/academy/media/classes/poster.jpg",
+        "duration": "PT29S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/classes/step-1.webp",
+            "caption": "في «شُعَبي» اضغط «شعبة جديدة»",
+            "hotspot": {
+              "x": 37.2,
+              "y": 92.8,
+              "w": 17.9,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/classes/step-2.webp",
+            "caption": "اكتب اسم الشعبة واختر موادّها، ثم اضغط «أنشئ الشعبة»",
+            "hotspot": {
+              "x": 65.8,
+              "y": 60.1,
+              "w": 17.6,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/classes/step-3.webp",
+            "caption": "اضغط «أضف طلبةً» والصق قائمة الأسماء دفعة واحدة",
+            "hotspot": {
+              "x": 41.9,
+              "y": 57,
+              "w": 16.3,
+              "h": 2.7
+            }
+          },
+          {
+            "image": "/academy/media/classes/step-4.webp",
+            "caption": "افتح الشعبة واضغط «رمز الربط» أعلى صفحتها",
+            "hotspot": {
+              "x": 47.1,
+              "y": 12.2,
+              "w": 10.1,
+              "h": 2.1
+            }
+          },
+          {
+            "image": "/academy/media/classes/step-5.webp",
+            "caption": "اضغط «شارك الرمز» وأرسله للطلبة وأولياء الأمور",
+            "hotspot": {
+              "x": 19.1,
+              "y": 54.5,
+              "w": 14.3,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/classes/step-6.webp",
+            "caption": "تأكّد من صاحب الحساب، ثم اضغط «موافقة»",
+            "hotspot": {
+              "x": 75.8,
+              "y": 54,
+              "w": 9.6,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "files",
@@ -78,7 +187,69 @@
         "لتعديل ورقة محفوظة لا تجهّزها من جديد: افتحها من «ملفاتي» واضغط «عدّل»، ثم «حدّث»."
       ],
       "tryPath": "/workspace",
-      "media": null
+      "media": {
+        "video": "/academy/media/files/video.mp4",
+        "poster": "/academy/media/files/poster.jpg",
+        "duration": "PT29S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/files/step-1.webp",
+            "caption": "تحت أي نتيجة اضغط «احفظ في ملفاتي»",
+            "hotspot": {
+              "x": 64.1,
+              "y": 7.5,
+              "w": 20.6,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/files/step-2.webp",
+            "caption": "للطباعة اضغط «تصدير» ثم «تصدير PDF»",
+            "hotspot": {
+              "x": 76.2,
+              "y": 14.8,
+              "w": 8.6,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/files/step-3.webp",
+            "caption": "افتح «حسابي» ← «ملفاتي»",
+            "hotspot": {
+              "x": 16.7,
+              "y": 53.3,
+              "w": 61.5,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/files/step-4.webp",
+            "caption": "اكتب جزءًا من العنوان في خانة البحث فتبقى الملفات المطابقة",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/files/step-5.webp",
+            "caption": "لتربط ملفًا بشعبة اضغط ⋯ على بطاقته",
+            "hotspot": {
+              "x": 7.9,
+              "y": 43.5,
+              "w": 5.1,
+              "h": 2.6
+            }
+          },
+          {
+            "image": "/academy/media/files/step-6.webp",
+            "caption": "اضغط «اختر الشعبة» واختر شعبتك",
+            "hotspot": {
+              "x": 15.1,
+              "y": 47.7,
+              "w": 61.5,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "lesson-plan",
@@ -101,7 +272,7 @@
         "video": "/academy/media/lesson-plan/video.mp4",
         "poster": "/academy/media/lesson-plan/poster.jpg",
         "duration": "PT12S",
-        "recordedAt": "2026-12-09",
+        "recordedAt": "2026-12-11",
         "steps": [
           {
             "image": "/academy/media/lesson-plan/step-1.webp",
@@ -148,7 +319,74 @@
         "في العرض اضغط «العب أسئلة العرض كتحدي بين الفرق» لتصير أسئلة الشرائح مسابقة للصف."
       ],
       "tryPath": "/ai-tools/slides",
-      "media": null
+      "media": {
+        "video": "/academy/media/slides/video.mp4",
+        "poster": "/academy/media/slides/poster.jpg",
+        "duration": "PT25S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/slides/step-1.webp",
+            "caption": "اضغط «جهّز الشرائح»",
+            "hotspot": {
+              "x": 39.6,
+              "y": 94.1,
+              "w": 20.8,
+              "h": 3.1
+            }
+          },
+          {
+            "image": "/academy/media/slides/step-2.webp",
+            "caption": "اضغط أي شريحة لتعدّل نصّها وصورتها، وسلّة المهملات لحذفها",
+            "hotspot": {
+              "x": 16.2,
+              "y": 59.2,
+              "w": 74.4,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/slides/step-3.webp",
+            "caption": "اختر من «مظهر العرض» لتغيّر الشكل",
+            "hotspot": {
+              "x": 25.3,
+              "y": 49.1,
+              "w": 21.7,
+              "h": 4.9
+            }
+          },
+          {
+            "image": "/academy/media/slides/step-4.webp",
+            "caption": "في الحصة اضغط «اعرض على الشاشة»",
+            "hotspot": {
+              "x": 30.7,
+              "y": 63,
+              "w": 30.8,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/slides/step-5.webp",
+            "caption": "انتقل بين الشرائح بـ«التالي» أو بالأسهم",
+            "hotspot": {
+              "x": 15.8,
+              "y": 94.8,
+              "w": 6.9,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/slides/step-6.webp",
+            "caption": "احفظها في «ملفاتي»، أو نزّلها PDF أو PPTX",
+            "hotspot": {
+              "x": 73.8,
+              "y": 84.9,
+              "w": 7.7,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "worksheet",
@@ -168,7 +406,64 @@
         "إن عدّلت سؤالًا له خطوات حلّ حُذفت خطواته لأنها لم تعد تطابقه، فاكتب الحل بنفسك إن احتجت إليه."
       ],
       "tryPath": "/ai-tools/worksheet",
-      "media": null
+      "media": {
+        "video": "/academy/media/worksheet/video.mp4",
+        "poster": "/academy/media/worksheet/poster.jpg",
+        "duration": "PT22S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/worksheet/step-1.webp",
+            "caption": "اختر «مستوى الصعوبة» و«عدد الأسئلة» من أعلى الصفحة",
+            "hotspot": {
+              "x": 46.3,
+              "y": 42.1,
+              "w": 7.4,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/worksheet/step-2.webp",
+            "caption": "ثم اضغط «جهّز ورقة العمل»",
+            "hotspot": {
+              "x": 54.7,
+              "y": 94.1,
+              "w": 27.9,
+              "h": 3.1
+            }
+          },
+          {
+            "image": "/academy/media/worksheet/step-3.webp",
+            "caption": "اضغط «إظهار الإجابات» لتراجع مفتاح الإجابات",
+            "hotspot": {
+              "x": 65.4,
+              "y": 75.8,
+              "w": 19,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/worksheet/step-4.webp",
+            "caption": "اضغط أي نص في الورقة لتعدّله مكانه، أو سلّة المهملات لحذف سؤال",
+            "hotspot": {
+              "x": 51.7,
+              "y": 18.4,
+              "w": 26,
+              "h": 2.6
+            }
+          },
+          {
+            "image": "/academy/media/worksheet/step-5.webp",
+            "caption": "وإن أردتها واجبًا رقميًا اضغط «أرسل للصف كواجب رقمي»",
+            "hotspot": {
+              "x": 29,
+              "y": 68.3,
+              "w": 35.9,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "activity",
@@ -186,7 +481,49 @@
         "للأنشطة الجاهزة على شاشة الصف مع مؤقت، مثل «تحدي الهروب» و«بنغو الرياضيات»، افتح «الحصة التفاعلية» من «الأدوات»."
       ],
       "tryPath": "/ai-tools/activity",
-      "media": null
+      "media": {
+        "video": "/academy/media/activity/video.mp4",
+        "poster": "/academy/media/activity/poster.jpg",
+        "duration": "PT14S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/activity/step-1.webp",
+            "caption": "في «نوع النشاط» اختر ما يناسب حصتك، مثل «حلقة الحوض»",
+            "hotspot": {
+              "x": 14.5,
+              "y": 60.4,
+              "w": 17.8,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/activity/step-2.webp",
+            "caption": "اضغط «جهّز النشاط»",
+            "hotspot": {
+              "x": 39.7,
+              "y": 94.1,
+              "w": 20.6,
+              "h": 3.1
+            }
+          },
+          {
+            "image": "/academy/media/activity/step-3.webp",
+            "caption": "اقرَأ خطوات النشاط وأدوار الطلبة",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/activity/step-4.webp",
+            "caption": "احفظه في «ملفاتي» أو صدّره",
+            "hotspot": {
+              "x": 64.1,
+              "y": 7.5,
+              "w": 20.6,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "quiz",
@@ -209,7 +546,7 @@
         "video": "/academy/media/quiz/video.mp4",
         "poster": "/academy/media/quiz/poster.jpg",
         "duration": "PT13S",
-        "recordedAt": "2026-12-09",
+        "recordedAt": "2026-12-11",
         "steps": [
           {
             "image": "/academy/media/quiz/step-1.webp",
@@ -262,7 +599,109 @@
         "امتحانك على الورق؟ اختر «امتحان ورقي» بدل «ولّد الأسئلة»، وأدخل العلامات بنفسك أو صوّر الأوراق بـ«امسح أوراق الصف»."
       ],
       "tryPath": "/evaluations",
-      "media": null
+      "media": {
+        "video": "/academy/media/evaluation/video.mp4",
+        "poster": "/academy/media/evaluation/poster.jpg",
+        "duration": "PT38S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/evaluation/step-1.webp",
+            "caption": "في «تقييماتي» اضغط الزر الدائري أسفل الشاشة لتبدأ «تقييم جديد»",
+            "hotspot": {
+              "x": 46.9,
+              "y": 92.3,
+              "w": 6.2,
+              "h": 3.1
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-2.webp",
+            "caption": "اختر «ولّد الأسئلة»",
+            "hotspot": {
+              "x": 66,
+              "y": 25.5,
+              "w": 14,
+              "h": 2.3
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-3.webp",
+            "caption": "اختر الكتاب",
+            "hotspot": {
+              "x": 8.5,
+              "y": 21.3,
+              "w": 83.1,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-4.webp",
+            "caption": "اختر الدروس أو «الكتاب كاملًا (كل الدروس)»",
+            "hotspot": {
+              "x": 9,
+              "y": 46.3,
+              "w": 74.4,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-5.webp",
+            "caption": "حدّد «أنواع الأسئلة» و«عدد الأسئلة»",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/evaluation/step-6.webp",
+            "caption": "اضغط «أنشئ وولّد الأسئلة»",
+            "hotspot": {
+              "x": 35.8,
+              "y": 85.9,
+              "w": 28.5,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-7.webp",
+            "caption": "يبقى التقييم مسودّة: راجع أسئلته وعدّلها قبل النشر",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/evaluation/step-8.webp",
+            "caption": "اضغط «انشر التقييم»",
+            "hotspot": {
+              "x": 40.8,
+              "y": 71.7,
+              "w": 18.4,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-9.webp",
+            "caption": "إن طلبت البطاقة شعبة اضغط «أرفقه بشعبة الآن»",
+            "hotspot": {
+              "x": 36.8,
+              "y": 30.2,
+              "w": 20.8,
+              "h": 2.3
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-10.webp",
+            "caption": "اختر شعبتك، فيختار كل طالب اسمه من قائمتها",
+            "hotspot": {
+              "x": 14.6,
+              "y": 39.7,
+              "w": 63.1,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/evaluation/step-11.webp",
+            "caption": "يظهر الرمز والرابط: اكتب الرمز على اللوح أو اضغط «انسخ الرابط»",
+            "hotspot": null
+          }
+        ]
+      }
     },
     {
       "id": "results",
@@ -282,7 +721,74 @@
         "كل طالب دون 60% في هدف ما يظهر في «مجموعات الدعم» في تبويب «الامتحانات» بالشعبة، ولكل مجموعة «ورقة علاجية»."
       ],
       "tryPath": "/evaluations",
-      "media": null
+      "media": {
+        "video": "/academy/media/results/video.mp4",
+        "poster": "/academy/media/results/poster.jpg",
+        "duration": "PT29S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/results/step-1.webp",
+            "caption": "افتح التقييم الذي صحّحته من قائمة «تقييماتي»",
+            "hotspot": {
+              "x": 22.5,
+              "y": 34.5,
+              "w": 59.8,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/results/step-2.webp",
+            "caption": "اضغط «لوحة النتائج»",
+            "hotspot": {
+              "x": 37.1,
+              "y": 84.2,
+              "w": 18.7,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/results/step-3.webp",
+            "caption": "راجع «المتوسط العام» و«توزيع المستويات»",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/results/step-4.webp",
+            "caption": "اضغط اسم الطالب لتضع علامة كل سؤال مفتوح",
+            "hotspot": {
+              "x": 33.2,
+              "y": 71.9,
+              "w": 57.8,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/results/step-5.webp",
+            "caption": "حين تنتهي اضغط «أعلن النتائج للطلبة»",
+            "hotspot": {
+              "x": 31.7,
+              "y": 48.6,
+              "w": 29.5,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/results/step-6.webp",
+            "caption": "لإخفائها لاحقًا اضغط «إخفاء النتائج عن الطلبة»",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/results/step-7.webp",
+            "caption": "تحت «ما لم تتقنه الشعبة» اضغط «جهّز ورقة عمل للشعبة» لتعالج ما فاتها",
+            "hotspot": {
+              "x": 12.3,
+              "y": 56.5,
+              "w": 25.9,
+              "h": 2.1
+            }
+          }
+        ]
+      }
     },
     {
       "id": "mistakes",
@@ -306,7 +812,7 @@
         "video": "/academy/media/mistakes/video.mp4",
         "poster": "/academy/media/mistakes/poster.jpg",
         "duration": "PT14S",
-        "recordedAt": "2026-12-09",
+        "recordedAt": "2026-12-11",
         "steps": [
           {
             "image": "/academy/media/mistakes/step-1.webp",
@@ -367,7 +873,74 @@
         "موعد التسليم يوم كامل بتوقيت عمّان: الواجب المستحق اليوم يبقى مفتوحًا حتى آخر اليوم."
       ],
       "tryPath": "/classes",
-      "media": null
+      "media": {
+        "video": "/academy/media/homework/video.mp4",
+        "poster": "/academy/media/homework/poster.jpg",
+        "duration": "PT28S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/homework/step-1.webp",
+            "caption": "في «شُعَبي» اضغط الشعبة التي تريد",
+            "hotspot": {
+              "x": 25.9,
+              "y": 20,
+              "w": 50.3,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/homework/step-2.webp",
+            "caption": "افتح تبويب «الواجبات»",
+            "hotspot": {
+              "x": 35,
+              "y": 17.8,
+              "w": 13.6,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/homework/step-3.webp",
+            "caption": "اضغط «واجب جديد»",
+            "hotspot": {
+              "x": 36.9,
+              "y": 28,
+              "w": 19.1,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/homework/step-4.webp",
+            "caption": "اكتب العنوان والتعليمات، ثم اضغط «غدًا» لتحدّد «موعد التسليم»",
+            "hotspot": {
+              "x": 80.8,
+              "y": 45.2,
+              "w": 4.4,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/homework/step-5.webp",
+            "caption": "اضغط «احفظ» فيراه طلبة الشعبة وأولياء أمورهم",
+            "hotspot": {
+              "x": 11.3,
+              "y": 89.5,
+              "w": 30.8,
+              "h": 5.3
+            }
+          },
+          {
+            "image": "/academy/media/homework/step-6.webp",
+            "caption": "افتح الواجب واضغط «انشره في محادثة الشعبة» ليصل إلى المحادثة أيضًا",
+            "hotspot": {
+              "x": 30.8,
+              "y": 84.3,
+              "w": 32.2,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "parents",
@@ -386,7 +959,79 @@
         "ردود الرسالة الجماعية تصلك وحدك."
       ],
       "tryPath": "/ai-tools/parent-message",
-      "media": null
+      "media": {
+        "video": "/academy/media/parents/video.mp4",
+        "poster": "/academy/media/parents/poster.jpg",
+        "duration": "PT32S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/parents/step-1.webp",
+            "caption": "في «الأدوات» افتح «رسالة لوليّ الأمر»",
+            "hotspot": {
+              "x": 15.1,
+              "y": 63.9,
+              "w": 23.5,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/parents/step-2.webp",
+            "caption": "اضغط «اختر من شُعَبي» واختر الشعبة ثم الطالب",
+            "hotspot": {
+              "x": 71.4,
+              "y": 32.4,
+              "w": 17.8,
+              "h": 2.3
+            }
+          },
+          {
+            "image": "/academy/media/parents/step-3.webp",
+            "caption": "اختر موضوع الرسالة ونبرتها وتوقيعك، فتظهر «معاينة الرسالة»",
+            "hotspot": {
+              "x": 40.9,
+              "y": 48.8,
+              "w": 12.3,
+              "h": 2.3
+            }
+          },
+          {
+            "image": "/academy/media/parents/step-4.webp",
+            "caption": "عدّل نص «معاينة الرسالة» كما تشاء قبل الإرسال",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/parents/step-5.webp",
+            "caption": "اضغط «أرسل عبر إقرأ» لتصل وليّ الأمر المرتبط بالطالب",
+            "hotspot": {
+              "x": 37.4,
+              "y": 81.2,
+              "w": 18.1,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/parents/step-6.webp",
+            "caption": "افتح «الرسائل» واضغط «رسالة جماعية» لرسالة تصل إلى كثيرين",
+            "hotspot": {
+              "x": 30.9,
+              "y": 13.7,
+              "w": 18.9,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/parents/step-7.webp",
+            "caption": "اضغط «اختيار الأعضاء» لتختار المستلمين",
+            "hotspot": {
+              "x": 37.1,
+              "y": 41.9,
+              "w": 18.5,
+              "h": 2.5
+            }
+          }
+        ]
+      }
     },
     {
       "id": "check-before-class",
@@ -406,7 +1051,54 @@
         "لكل حساب حصة شهرية لتجهيز مواد جديدة. «نسخة محفوظة · انتهت حصة هذا الشهر» تعني نسخة جُهّزت من قبل، وتتجدّد الحصة مطلع الشهر. وتجد نسبة ما استخدمته في «حسابي» ← «الإعدادات»."
       ],
       "tryPath": "/ai-tools/worksheet",
-      "media": null
+      "media": {
+        "video": "/academy/media/check-before-class/video.mp4",
+        "poster": "/academy/media/check-before-class/poster.jpg",
+        "duration": "PT28S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/check-before-class/step-1.webp",
+            "caption": "اقرَأ شارة المصدر في رأس الأداة: «وضع العرض · محتوى تجريبي»",
+            "hotspot": null
+          },
+          {
+            "image": "/academy/media/check-before-class/step-2.webp",
+            "caption": "اضغط «إظهار الإجابات» لتظهر إجابة المفتاح في كل سؤال",
+            "hotspot": {
+              "x": 65.4,
+              "y": 79.9,
+              "w": 19,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/check-before-class/step-3.webp",
+            "caption": "اضغط نص السؤال لتفتح محرّره وتصحّح فيه",
+            "hotspot": {
+              "x": 42.2,
+              "y": 82,
+              "w": 19.1,
+              "h": 2.4
+            }
+          },
+          {
+            "image": "/academy/media/check-before-class/step-4.webp",
+            "caption": "اضغط «أعد التجهيز» لتحصل على نسخة جديدة",
+            "hotspot": {
+              "x": 69.5,
+              "y": 24.6,
+              "w": 15.2,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/check-before-class/step-5.webp",
+            "caption": "لم يُصوَّر هنا: «بلّغ عن مشكلة في هذه النسخة». اقرَأ الخطوة 4 أدناه.",
+            "hotspot": null
+          }
+        ]
+      }
     },
     {
       "id": "games",
@@ -424,7 +1116,99 @@
         "تتّسع اللعبة المباشرة لمئة لاعب، وأسئلتها من 3 إلى 30."
       ],
       "tryPath": "/ai-tools/game",
-      "media": null
+      "media": {
+        "video": "/academy/media/games/video.mp4",
+        "poster": "/academy/media/games/poster.jpg",
+        "duration": "PT33S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/games/step-1.webp",
+            "caption": "اختر «عدد الفرق» الذي يناسب صفك",
+            "hotspot": {
+              "x": 74.1,
+              "y": 64.5,
+              "w": 2,
+              "h": 2.3
+            }
+          },
+          {
+            "image": "/academy/media/games/step-2.webp",
+            "caption": "حدّد «عدد الأسئلة» في التحدي",
+            "hotspot": {
+              "x": 88,
+              "y": 79.2,
+              "w": 2,
+              "h": 2.3
+            }
+          },
+          {
+            "image": "/academy/media/games/step-3.webp",
+            "caption": "اضغط «جهّز التحدي»",
+            "hotspot": {
+              "x": 41.2,
+              "y": 86.3,
+              "w": 17.7,
+              "h": 2.7
+            }
+          },
+          {
+            "image": "/academy/media/games/step-4.webp",
+            "caption": "اضغط «ابدأ التحدي» ليظهر التحدي على شاشة الصف",
+            "hotspot": {
+              "x": 36.3,
+              "y": 80.7,
+              "w": 18.7,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/games/step-5.webp",
+            "caption": "اضغط «التالي» لتنتقل من شريحة العنوان",
+            "hotspot": {
+              "x": 15.8,
+              "y": 94.8,
+              "w": 6.9,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/games/step-6.webp",
+            "caption": "اضغط «التالي» ثانيةً حتى يظهر السؤال، وترفع الفرق أيديها للإجابة",
+            "hotspot": {
+              "x": 15.8,
+              "y": 94.8,
+              "w": 6.9,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/games/step-7.webp",
+            "caption": "اضغط «أظهر الإجابة» لتعرض الإجابة الصحيحة",
+            "hotspot": {
+              "x": 37.2,
+              "y": 85,
+              "w": 18.5,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/games/step-8.webp",
+            "caption": "اضغط الفريق الذي أصاب، فتُحتسب نقاطه على الشاشة",
+            "hotspot": {
+              "x": 65,
+              "y": 70.5,
+              "w": 10.1,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/games/step-9.webp",
+            "caption": "لم يُصوَّر هنا: اللعب على الأجهزة بـ«رمز اللعبة». اقرَأ الخطوة 3 أدناه.",
+            "hotspot": null
+          }
+        ]
+      }
     },
     {
       "id": "whiteboard",
@@ -444,7 +1228,99 @@
         "ما لم تحفظه يضيع حين تغادر السبورة، والرابط يعرض آخر نسخة محفوظة، فاحفظ قبل أن تشارك."
       ],
       "tryPath": "/ai-tools/whiteboard",
-      "media": null
+      "media": {
+        "video": "/academy/media/whiteboard/video.mp4",
+        "poster": "/academy/media/whiteboard/poster.jpg",
+        "duration": "PT36S",
+        "recordedAt": "2026-12-11",
+        "steps": [
+          {
+            "image": "/academy/media/whiteboard/step-1.webp",
+            "caption": "في «الأدوات» افتح «السبورة»",
+            "hotspot": {
+              "x": 26.9,
+              "y": 66.1,
+              "w": 12,
+              "h": 2.8
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-2.webp",
+            "caption": "اكتب على الصفحة بـ«القلم»",
+            "hotspot": {
+              "x": 44.9,
+              "y": 78.1,
+              "w": 5.1,
+              "h": 2.6
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-3.webp",
+            "caption": "امسح ما كتبت بـ«الممحاة»",
+            "hotspot": {
+              "x": 53.6,
+              "y": 78.2,
+              "w": 5.1,
+              "h": 2.4
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-4.webp",
+            "caption": "اختر الخلفية «مربعات»",
+            "hotspot": {
+              "x": 23,
+              "y": 2.4,
+              "w": 8.9,
+              "h": 2.3
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-5.webp",
+            "caption": "اضغط «رسم دالة»",
+            "hotspot": {
+              "x": 31.3,
+              "y": 92.1,
+              "w": 11.3,
+              "h": 5.2
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-6.webp",
+            "caption": "اكتب المعادلة في الحقل ثم اضغط «ارسم»",
+            "hotspot": {
+              "x": 16.7,
+              "y": 67.5,
+              "w": 7,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-7.webp",
+            "caption": "اضغط «حفظ السبورة»",
+            "hotspot": {
+              "x": 46.2,
+              "y": 93.4,
+              "w": 5.1,
+              "h": 2.6
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-8.webp",
+            "caption": "اضغط «حفظ» فتجد السبورة في «ملفاتي»",
+            "hotspot": {
+              "x": 16.2,
+              "y": 54.7,
+              "w": 6.8,
+              "h": 2.5
+            }
+          },
+          {
+            "image": "/academy/media/whiteboard/step-9.webp",
+            "caption": "لم يُصوَّر هنا: «تصدير PDF» و«مشاركة السبورة برابط». اقرَأ الخطوة 4 أدناه.",
+            "hotspot": null
+          }
+        ]
+      }
     }
   ]
 }
