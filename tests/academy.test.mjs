@@ -228,7 +228,7 @@ test('builder: the video is not autoplayed, the demo-data note and the other les
 });
 
 test('css: on a wide screen the tall phone recording is fitted to the window, not left 934px tall', () => {
-  const css = read('../academy.css');
+  const css = read('academy.css');
   const rule = css.match(/@media \(min-width: 700px\) \{\s*\.academy-video \{([^}]*)\}/);
   assert.ok(rule, 'a wide-screen rule for .academy-video');
   assert.match(rule[1], /aspect-ratio:\s*780\s*\/\s*2024/);
