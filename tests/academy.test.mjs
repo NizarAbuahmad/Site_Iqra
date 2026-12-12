@@ -234,3 +234,12 @@ test('css: on a wide screen the tall phone recording is fitted to the window, no
   assert.match(rule[1], /aspect-ratio:\s*780\s*\/\s*2024/);
   assert.match(rule[1], /100vh/);
 });
+
+test('css: on a wide screen the walkthrough puts the screenshot beside its caption and sizes it by the window', () => {
+  const css = read('academy.css');
+  const rule = css.match(/@media \(min-width: 800px\) \{([\s\S]*?)\n\}/);
+  assert.ok(rule, 'a wide-screen block for the walkthrough player');
+  assert.match(rule[1], /\.walk-player \{[^}]*display: grid/);
+  assert.match(rule[1], /\.walk-img \{[^}]*100vh/);
+  assert.match(rule[1], /\.walk-frame \{[^}]*fit-content/);
+});
