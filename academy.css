@@ -42,6 +42,18 @@
 .walk-hot { position: absolute; padding: 0; border: 3px solid #FF7A59; border-radius: 12px; background: rgba(255,122,89,0.14); cursor: pointer; animation: walk-pulse 1.4s ease-in-out infinite; }
 .walk-hot::after { content: ""; position: absolute; inset: -12px; }
 .walk-hot:focus-visible { outline: 3px solid var(--indigo, #5248C8); outline-offset: 3px; }
+/* On a wide screen the stacked player (count, caption, a 744px-tall screenshot, buttons) is ~924px
+   tall, taller than most windows. Put the screenshot beside the caption and buttons and size it by
+   the window's height (420px minimum, its natural 744px maximum). The ring is placed in percent
+   of the frame, and the frame is exactly the image plus its border, so it stays on its target. */
+@media (min-width: 800px) {
+  .walk-player { max-width: 720px; display: grid; grid-template-columns: auto minmax(220px, 1fr); column-gap: 32px; align-items: start; text-align: start; }
+  .walk-frame { grid-column: 1; grid-row: 1 / span 2; width: fit-content; }
+  .walk-img { width: auto; height: max(420px, min(744px, calc(100vh - 136px))); height: max(420px, min(744px, calc(100dvh - 136px))); }
+  .walk-status { grid-column: 2; grid-row: 1; align-self: end; }
+  .walk-controls { grid-column: 2; grid-row: 2; justify-content: flex-start; align-self: start; }
+  .walk-player .walk-caption { min-height: 0; }
+}
 .walk-caption { min-height: 3.5em; font-size: 17px; line-height: 1.75; color: var(--text, #1A1840); margin: 14px 0; }
 .walk-status { margin-bottom: 14px; }
 .walk-status .walk-caption { margin: 0; }
