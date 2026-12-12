@@ -226,3 +226,11 @@ test('builder: the video is not autoplayed, the demo-data note and the other les
     assert.equal(html.includes('href="/academy/x"'), false, 'a page does not list itself among the others');
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test('css: on a wide screen the tall phone recording is fitted to the window, not left 934px tall', () => {
+  const css = read('../academy.css');
+  const rule = css.match(/@media \(min-width: 700px\) \{\s*\.academy-video \{([^}]*)\}/);
+  assert.ok(rule, 'a wide-screen rule for .academy-video');
+  assert.match(rule[1], /aspect-ratio:\s*780\s*\/\s*2024/);
+  assert.match(rule[1], /100vh/);
+});
