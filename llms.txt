@@ -93,4 +93,4 @@ Iqrra (إقرأ) — Arabic teaching assistant for the Jordanian national curric
 https://www.iqrra.com/ · info@iqrra.com
 
 Coverage figures generated from the same curriculum snapshot that builds
-https://www.iqrra.com/manhaj. Last generated: 2026-12-11.
+https://www.iqrra.com/manhaj. Last generated: 2026-12-12.

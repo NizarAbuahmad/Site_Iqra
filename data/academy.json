@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "tracks": [
     {
       "id": "start",
@@ -43,8 +43,8 @@
       "media": {
         "video": "/academy/media/today/video.mp4",
         "poster": "/academy/media/today/poster.jpg",
-        "duration": "PT18S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT22S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/today/step-1.webp",
@@ -104,8 +104,8 @@
       "media": {
         "video": "/academy/media/classes/video.mp4",
         "poster": "/academy/media/classes/poster.jpg",
-        "duration": "PT29S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT32S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/classes/step-1.webp",
@@ -190,8 +190,8 @@
       "media": {
         "video": "/academy/media/files/video.mp4",
         "poster": "/academy/media/files/poster.jpg",
-        "duration": "PT29S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT34S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/files/step-1.webp",
@@ -271,8 +271,8 @@
       "media": {
         "video": "/academy/media/lesson-plan/video.mp4",
         "poster": "/academy/media/lesson-plan/poster.jpg",
-        "duration": "PT12S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT21S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/lesson-plan/step-1.webp",
@@ -322,8 +322,8 @@
       "media": {
         "video": "/academy/media/slides/video.mp4",
         "poster": "/academy/media/slides/poster.jpg",
-        "duration": "PT25S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT28S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/slides/step-1.webp",
@@ -409,8 +409,8 @@
       "media": {
         "video": "/academy/media/worksheet/video.mp4",
         "poster": "/academy/media/worksheet/poster.jpg",
-        "duration": "PT22S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT27S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/worksheet/step-1.webp",
@@ -484,8 +484,8 @@
       "media": {
         "video": "/academy/media/activity/video.mp4",
         "poster": "/academy/media/activity/poster.jpg",
-        "duration": "PT14S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT17S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/activity/step-1.webp",
@@ -545,8 +545,8 @@
       "media": {
         "video": "/academy/media/quiz/video.mp4",
         "poster": "/academy/media/quiz/poster.jpg",
-        "duration": "PT13S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT30S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/quiz/step-1.webp",
@@ -602,8 +602,8 @@
       "media": {
         "video": "/academy/media/evaluation/video.mp4",
         "poster": "/academy/media/evaluation/poster.jpg",
-        "duration": "PT38S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT50S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/evaluation/step-1.webp",
@@ -724,8 +724,8 @@
       "media": {
         "video": "/academy/media/results/video.mp4",
         "poster": "/academy/media/results/poster.jpg",
-        "duration": "PT29S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT36S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/results/step-1.webp",
@@ -811,8 +811,8 @@
       "media": {
         "video": "/academy/media/mistakes/video.mp4",
         "poster": "/academy/media/mistakes/poster.jpg",
-        "duration": "PT14S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT26S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/mistakes/step-1.webp",
@@ -876,8 +876,8 @@
       "media": {
         "video": "/academy/media/homework/video.mp4",
         "poster": "/academy/media/homework/poster.jpg",
-        "duration": "PT28S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT30S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/homework/step-1.webp",
@@ -962,8 +962,8 @@
       "media": {
         "video": "/academy/media/parents/video.mp4",
         "poster": "/academy/media/parents/poster.jpg",
-        "duration": "PT32S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT37S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/parents/step-1.webp",
@@ -1054,8 +1054,8 @@
       "media": {
         "video": "/academy/media/check-before-class/video.mp4",
         "poster": "/academy/media/check-before-class/poster.jpg",
-        "duration": "PT28S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT36S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/check-before-class/step-1.webp",
@@ -1119,8 +1119,8 @@
       "media": {
         "video": "/academy/media/games/video.mp4",
         "poster": "/academy/media/games/poster.jpg",
-        "duration": "PT33S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT43S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/games/step-1.webp",
@@ -1231,8 +1231,8 @@
       "media": {
         "video": "/academy/media/whiteboard/video.mp4",
         "poster": "/academy/media/whiteboard/poster.jpg",
-        "duration": "PT36S",
-        "recordedAt": "2026-12-11",
+        "duration": "PT42S",
+        "recordedAt": "2026-12-12",
         "steps": [
           {
             "image": "/academy/media/whiteboard/step-1.webp",
