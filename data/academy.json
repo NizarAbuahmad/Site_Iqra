@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-20",
   "tracks": [
     {
       "id": "start",
@@ -603,7 +603,7 @@
         "video": "/academy/media/evaluation/video.mp4",
         "poster": "/academy/media/evaluation/poster.jpg",
         "duration": "PT50S",
-        "recordedAt": "2026-12-12",
+        "recordedAt": "2026-12-20",
         "steps": [
           {
             "image": "/academy/media/evaluation/step-1.webp",
@@ -725,7 +725,7 @@
         "video": "/academy/media/results/video.mp4",
         "poster": "/academy/media/results/poster.jpg",
         "duration": "PT36S",
-        "recordedAt": "2026-12-12",
+        "recordedAt": "2026-12-20",
         "steps": [
           {
             "image": "/academy/media/results/step-1.webp",
@@ -812,7 +812,7 @@
         "video": "/academy/media/mistakes/video.mp4",
         "poster": "/academy/media/mistakes/poster.jpg",
         "duration": "PT26S",
-        "recordedAt": "2026-12-12",
+        "recordedAt": "2026-12-20",
         "steps": [
           {
             "image": "/academy/media/mistakes/step-1.webp",
@@ -1055,7 +1055,7 @@
         "video": "/academy/media/check-before-class/video.mp4",
         "poster": "/academy/media/check-before-class/poster.jpg",
         "duration": "PT36S",
-        "recordedAt": "2026-12-12",
+        "recordedAt": "2026-12-20",
         "steps": [
           {
             "image": "/academy/media/check-before-class/step-1.webp",
