@@ -279,7 +279,7 @@ const promptsPostLd = (p) =>
         itemListElement: [...general, ...iqraa].map((it, i) => ({
           '@type': 'ListItem',
           position: i + 1,
-          name: it.code,
+          name: it.code.replace(/^\//, ''), // no leading slash: Google reads "/x" as a URL path and 404s it
           description: it.desc,
         })),
       },
