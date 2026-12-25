@@ -193,9 +193,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 
+<link rel="preload" as="image" href="img/hero-phone.jpg" media="(max-width: 640px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-desktop.jpg" media="(min-width: 641px)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"></noscript>
 <link rel="stylesheet" href="/ask.css">
 <style>
   :root{
@@ -591,6 +594,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </header>
 
+<main id="main">
 <div class="hero">
   <div class="wrap">
   <div class="hero-copy">
@@ -621,7 +625,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
          the video. -->
     <picture>
       <source media="(max-width: 640px)" srcset="img/hero-phone.jpg" width="720" height="1280">
-      <img src="img/hero-desktop.jpg" width="1280" height="720"
+      <img src="img/hero-desktop.jpg" width="1280" height="720" fetchpriority="high"
            data-video="img/hero-desktop.mp4" data-video-phone="img/hero-phone.mp4"
            alt="جولة في إقرأ: من صفحة «اليوم» يُعِدّ المعلّم لدرس «تركيب الاقترانات» خطة درس فيها أشكال من الكتاب المدرسي، ثم ورقة عمل، ثم شرائح يعرضها على الشاشة.">
     </picture>
@@ -847,6 +851,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </div>
+</main>
 
 <footer>
   <!-- /manhaj is linked here as well as in the header because `nav` is
