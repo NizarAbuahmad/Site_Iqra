@@ -958,6 +958,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       })
         .then(function (r) {
           if (!r.ok) throw new Error(r.status);
+          // Tag Manager listens for this; a cancelled submit never reaches its form trigger.
+          (window.dataLayer = window.dataLayer || []).push({ event: 'suggestion_submit' });
           form.reset();
           say.className = 'say ok';
           say.textContent = 'وصلتنا رسالتك، شكرًا لك. سنرد إن تركت وسيلة للتواصل.';
