@@ -160,7 +160,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "كيف يراجع إقرأ الإجابات الرياضية؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "يستخدم إقرأ أداة تحقق رياضية لمراجعة الإجابات قبل عرضها. وإذا تعذّر التحقق من إجابة، يوضّح لك أنها تحتاج إلى مراجعة. تساعد هذه الخطوة على تقليل الأخطاء، وتبقى مراجعتك للمحتوى ضرورية قبل استخدامه مع طلبتك."
+            "text": "يفحص إقرأ ما يمكن فحصه من إجابات الرياضيات بأداة تحقق رياضية مستقلة، ويضع علامة «تم التحقق» على كل إجابة ثبتت صحّتها. بعض الإجابات لا تستطيع الأداة فحصها، مثل أسئلة الصح والخطأ، فتظهر دون هذه العلامة. راجع المحتوى دائمًا قبل استخدامه مع طلبتك."
           }
         },
         {
@@ -168,7 +168,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "هل الصف والمادة اللذان أدرّسهما متاحان؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "تضم المنصّة أكثر من ٥٠ زوجًا من الصف والمادة، من الصف الأول إلى العاشر، ومنها الرياضيات والعلوم والفيزياء والكيمياء والأحياء واللغتان العربية والإنجليزية والتربية الإسلامية والمهارات الرقمية، بأكثر من ١٨٠٠ درس ونتاجاتها. تختلف التغطية بحسب الصف والمادة؛ تصفّح صفحة المناهج للاطلاع على المتاح، وأخبرنا بما تحتاج إلى إضافته."
+            "text": "تغطي المنصّة الصفوف من الأول إلى العاشر، في ١٣ مادة. تختلف التغطية بحسب الصف والمادة؛ تصفّح صفحة المناهج للاطلاع على المتاح، وأخبرنا بما تحتاج إلى إضافته."
           }
         },
         {
@@ -458,9 +458,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .blog-all a, .foot-nav a, .foot-legal a, footer a.mail{position:relative}
   .blog-all a::after, .foot-nav a::after, .foot-legal a::after, footer a.mail::after{content:""; position:absolute; inset:-12px -6px}
 
-  /* Click-to-play facade, not a bare iframe: an embed pulls YouTube's player
-     on every page load, and these teachers open the site on mobile data.
-     Nothing from YouTube is fetched until the poster is clicked. */
+  /* Click-to-play: teachers open the site on mobile data, so nothing but the
+     poster is fetched until they press play. Self-hosted, no third-party player. */
   .video{max-width:760px; margin:40px auto 0}
   .video-play{display:block; width:100%; padding:0; border:0; background:none; cursor:pointer; position:relative; border-radius:16px; overflow:hidden; line-height:0}
   .video-play img{width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; display:block; background:var(--card)}
@@ -470,7 +469,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .video-play:hover .play svg{transform:scale(1.06)}
   .video-play .play svg{transition:transform .15s}
   .video-play:focus-visible{outline:3px solid var(--indigo); outline-offset:3px}
-  .video iframe{width:100%; aspect-ratio:16/9; border:0; border-radius:16px; display:block}
+  .video video{width:100%; aspect-ratio:16/9; border-radius:16px; display:block; background:var(--ink)}
+  .video video:focus-visible{outline:3px solid var(--indigo); outline-offset:3px}
+  /* Phones get the 9:16 cut, like the hero. */
+  @media(max-width:640px){
+    .video{max-width:340px}
+    .video-play img, .video video{aspect-ratio:9/16}
+  }
   .video-cap{text-align:center; color:var(--muted); font-size:15px; margin:14px 0 0}
 
   /* closing */
@@ -599,10 +604,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
         حمّل التطبيق
       </a>
-      <a class="btn btn-primary btn-web" href="https://app.iqrra.com">ابدأ الآن</a>
+      <a class="btn btn-primary btn-web" href="https://app.iqrra.com">حضّر درسك الأول مجانًا</a>
       <a class="btn btn-ghost btn-manhaj" href="/manhaj">تصفَّح المناهج</a>
     </div>
-    <p class="note">استمتع بالتجربة مجانًا • متوافق تمامًا مع متصفحات الأجهزة المحمولة والمكتبية</p>
+    <p class="note">مجاني خلال الفترة التجريبية · يعمل من المتصفح دون تنزيل</p>
   </div>
   <figure class="hero-video">
     <!-- A silent, looping tour of the real app: the web app in demo mode (what
@@ -633,7 +638,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="stats"><b>١٠</b> صفوف · <b>١٣</b> مادة · أكثر من <b>٤٬٥٠٠</b> نتاج تعلّم من مناهج المركز الوطني لتطوير المناهج</p>
     <!-- stats:end -->
     <!-- The Android app is a secondary path, so one text link, not a second
-         solid button beside «ابدأ الآن». -->
+         solid button beside «حضّر درسك الأول مجانًا». -->
     <a class="android-line" href="https://play.google.com/store/apps/details?id=com.iqra.teachingassistant">تطبيق أندرويد متوفر الآن على Google Play <span aria-hidden="true">←</span></a>
   </div>
   </div>
@@ -652,16 +657,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>حدّد الصف والمادة والوحدة والدرس، ليبني <b class="bn">إقرأ</b> المحتوى على نتاجات التعلّم الخاصة به.</p>
       </div>
       <div class="feat">
-        <h3>مراجعة آلية للإجابات الرياضية</h3>
-        <p>يراجع <b class="bn">إقرأ</b> الإجابات الرياضية آليًا للمساعدة على تقليل الأخطاء، ويوضّح ما يحتاج إلى مراجعتك.</p>
+        <h3>ترى أي إجابة رياضية تحقّقنا منها</h3>
+        <p>تفحص أداة رياضية مستقلة ما يمكنها فحصه من الإجابات، ويضع <b class="bn">إقرأ</b> علامة على كل إجابة ثبتت صحّتها. والباقي تراجعه أنت.</p>
       </div>
       <div class="feat">
         <h3>أدواتك اليومية في مكان واحد</h3>
-        <p>حضّر خطة الدرس، وأوراق العمل، والاختبارات، والأنشطة، وشرائح العرض. وأنشئ تقييمات تشاركها مع طلبتك برابط.</p>
+        <p>حضّر خطة الدرس، وأوراق العمل، والاختبارات، والأنشطة، وشرائح العرض.</p>
       </div>
       <div class="feat">
-        <h3>تجربة عربية من البداية</h3>
-        <p>واجهة عربية واضحة ومحتوى مصمّم لمساعدة المعلّم في الأردن على التحضير والاستخدام داخل الصف.</p>
+        <h3>اعرف أين أخطأت الشعبة</h3>
+        <p>شارك التقييم مع طلبتك برابط، وشاهد العلامات والأسئلة التي تحتاج إلى إعادة شرح.</p>
       </div>
     </div>
     </div>
@@ -685,10 +690,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>راجع المحتوى وأضف لمستك بما يناسب مستوى طلبتك، ثم اطبعه أو اعرضه في الصف.</p>
       </div>
     </div>
+    <!-- One lesson («الاشتقاق») in the real app (web build, demo mode), 60 s, silent,
+         captions burned in: pick the lesson → plan → quiz → send to a class → results.
+         Recorded 2026-12-25. The «تم التحقق» badges are the real SymPy verifier's
+         verdicts (7 of the 10 answers); the students and their marks are invented.
+         tour-desktop.mp4 is 1920x1080, tour-phone.mp4 is 720x1280. -->
     <div class="video">
       <button type="button" class="video-play" id="video-play"
-              aria-label="شغّل الفيديو: شاهد كيف تحضّر حصّتك مع إقرأ">
-        <img src="img/video-poster.jpg" alt="" width="1280" height="720" loading="lazy">
+              aria-label="شغّل الفيديو: من اختيار الدرس إلى نتائج الصف">
+        <picture>
+          <source media="(max-width: 640px)" srcset="img/tour-phone.jpg" width="720" height="1280">
+          <img src="img/tour-desktop.jpg" alt="" width="1920" height="1080" loading="lazy">
+        </picture>
         <span class="play" aria-hidden="true">
           <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
             <circle cx="36" cy="36" r="34" fill="#FF7A59"/>
@@ -696,7 +709,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </svg>
         </span>
       </button>
-      <p class="video-cap">شاهد كيف تحضّر حصّتك مع إقرأ</p>
+      <p class="video-cap">شاهد الخطوات في دقيقة، من اختيار الدرس إلى نتائج الصف. الفيديو دون صوت، وبيانات الطلبة فيه تجريبية.</p>
     </div>
   </div>
 </section>
@@ -719,11 +732,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </details>
       <details class="faq-item">
         <summary>كيف يراجع إقرأ الإجابات الرياضية؟<span class="chevron" aria-hidden="true"></span></summary>
-        <p>يستخدم <b class="bn">إقرأ</b> أداة تحقق رياضية لمراجعة الإجابات قبل عرضها. وإذا تعذّر التحقق من إجابة، يوضّح لك أنها تحتاج إلى مراجعة. تساعد هذه الخطوة على تقليل الأخطاء، وتبقى مراجعتك للمحتوى ضرورية قبل استخدامه مع طلبتك.</p>
+        <p>يفحص <b class="bn">إقرأ</b> ما يمكن فحصه من إجابات الرياضيات بأداة تحقق رياضية مستقلة، ويضع علامة «تم التحقق» على كل إجابة ثبتت صحّتها. بعض الإجابات لا تستطيع الأداة فحصها، مثل أسئلة الصح والخطأ، فتظهر دون هذه العلامة. راجع المحتوى دائمًا قبل استخدامه مع طلبتك.</p>
       </details>
       <details class="faq-item">
         <summary>هل الصف والمادة اللذان أدرّسهما متاحان؟<span class="chevron" aria-hidden="true"></span></summary>
-        <p>تضم المنصّة أكثر من ٥٠ زوجًا من الصف والمادة، من الصف الأول إلى العاشر، ومنها الرياضيات والعلوم والفيزياء والكيمياء والأحياء واللغتان العربية والإنجليزية والتربية الإسلامية والمهارات الرقمية، بأكثر من ١٨٠٠ درس ونتاجاتها. تختلف التغطية بحسب الصف والمادة؛ تصفّح صفحة المناهج للاطلاع على المتاح، وأخبرنا بما تحتاج إلى إضافته.</p>
+        <p>تغطي المنصّة الصفوف من الأول إلى العاشر، في ١٣ مادة. تختلف التغطية بحسب الصف والمادة؛ تصفّح <a href="/manhaj">صفحة المناهج</a> للاطلاع على المتاح، وأخبرنا بما تحتاج إلى إضافته.</p>
       </details>
       <details class="faq-item">
         <summary>هل أحتاج إلى تنزيل تطبيق؟<span class="chevron" aria-hidden="true"></span></summary>
@@ -829,7 +842,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2>حصّتك القادمة تبدأ من هنا</h2>
     <p>اختر درسًا، وجهّز أول مادة تعليمية لك مع <b class="bn">إقرأ</b>.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://app.iqrra.com">ابدأ الآن</a>
+      <a class="btn btn-primary" href="https://app.iqrra.com">حضّر درسك الأول مجانًا</a>
       <a class="btn btn-onnavy" href="/manhaj">تصفّح المناهج</a>
     </div>
   </div>
@@ -895,18 +908,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   })();
 
-  // Swap the poster for the real player only on click. nocookie host so
-  // nothing is set until someone actually chooses to watch.
+  // Swap the poster for the video only on click, in the cut that fits the screen.
   (function () {
     var b = document.getElementById('video-play');
     if (!b) return;
     b.addEventListener('click', function () {
-      var f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/MT67Oh7TySk?autoplay=1&rel=0';
-      f.title = 'شرح مساعد إقرأ للمعلمين';
-      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture';
-      f.allowFullscreen = true;
-      b.replaceWith(f);
+      var cut = window.matchMedia('(max-width: 640px)').matches ? 'img/tour-phone' : 'img/tour-desktop';
+      var v = document.createElement('video');
+      v.controls = true;
+      v.muted = true;
+      v.playsInline = true;
+      v.poster = cut + '.jpg';
+      v.src = cut + '.mp4';
+      v.setAttribute('aria-label', 'من اختيار الدرس إلى نتائج الصف في إقرأ');
+      b.replaceWith(v);
+      v.focus();
+      var p = v.play();
+      if (p) p.catch(function () {}); // refused: the controls are there
     });
   })();
 </script>
